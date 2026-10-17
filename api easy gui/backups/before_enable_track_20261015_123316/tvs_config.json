@@ -1,0 +1,16 @@
+{
+  "use_sku_exact": true,
+  "use_sku_signature": true,
+  "use_name_exact": true,
+  "use_name_fuzzy": true,
+  "name_fuzzy_min": 0.85,
+  "min_confidence": 0.85,
+  "archive_age_days": 365,
+  "country": "EGY",
+  "default_restore_qty": 50,
+  "learned_fields": [],
+  "max_rpm": 30,
+  "circuit_breaker_threshold": 3,
+  "sku_signature_len": 6,
+  "sku_prefix_check": 8
+}

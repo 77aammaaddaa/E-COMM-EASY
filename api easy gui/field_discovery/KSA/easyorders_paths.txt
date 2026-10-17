@@ -1,0 +1,58 @@
+id | str | 2861613e-5204-47b5-aa7d-4f1776b45521
+created_at | str | 2025-02-10T00:46:24.149067Z
+store_id | str | 2740e9a6-5ee0-4c46-868e-0a84f4aa4299
+name | str | • ساعة Aolon GTR Mini
+price | int | 140
+slug | str | saah-aolon-gtr-mini
+thumb | str | https://media.taager.com/2769de0a-97fa-4be6-af2e-b87e94a1a4fb.jpg
+position | int | 0
+hidden | bool | False
+quantity | int | 0
+track_stock | bool | False
+disable_orders_for_no_stock | bool | False
+show_landing_in_same_page | bool | False
+is_quantity_hidden | bool | False
+is_header_hidden | bool | False
+is_free_shipping | bool | False
+custom_currency | str | 
+is_checkout_before_description | bool | False
+hide_related_products | bool | False
+is_taager_submit_active | bool | False
+is_ecombo_submit_active | bool | False
+is_mosaweq_submit_active | bool | False
+is_alturky_submit_active | bool | False
+is_jamaica_submit_active | bool | False
+is_engzny_submit_active | bool | False
+is_digital | bool | False
+is_cloaking_active | bool | False
+id | str | 2861613e-5204-47b5-aa7d-4f1776b45521
+created_at | str | 2025-02-10T00:46:24.149067Z
+store_id | str | 2740e9a6-5ee0-4c46-868e-0a84f4aa4299
+name | str | • ساعة Aolon GTR Mini
+price | int | 140
+description | str | • *مميزات المنتج*
+• بالمقارنة مع GTR، فإن ساعة GTR Mini Bluetooth الذكية هذه مع...
+slug | str | saah-aolon-gtr-mini
+thumb | str | https://media.taager.com/2769de0a-97fa-4be6-af2e-b87e94a1a4fb.jpg
+images | list | [4 items]
+images[0] | list[4] | 
+position | int | 0
+hidden | bool | False
+quantity | int | 0
+track_stock | bool | True
+disable_orders_for_no_stock | bool | True
+show_landing_in_same_page | bool | False
+is_quantity_hidden | bool | False
+is_header_hidden | bool | False
+is_free_shipping | bool | False
+custom_currency | str | 
+is_checkout_before_description | bool | False
+hide_related_products | bool | False
+is_taager_submit_active | bool | False
+is_ecombo_submit_active | bool | False
+is_mosaweq_submit_active | bool | False
+is_alturky_submit_active | bool | False
+is_jamaica_submit_active | bool | False
+is_engzny_submit_active | bool | False
+is_digital | bool | False
+is_cloaking_active | bool | False

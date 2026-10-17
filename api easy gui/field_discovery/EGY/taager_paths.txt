@@ -1,0 +1,41 @@
+categoryId | int | 222
+type | str | bundle
+categoryName | dict | {...}
+categoryName.ar | str | عروض ترفيهية
+categoryName.en | str | leisure bundles
+name | dict | {...}
+name.ar | str | عرض حامل استحمام الطفل + طيق دوار 360 درجة
+name.en | str | عرض حامل استحمام الطفل + طيق دوار 360 درجة
+country | str | EGY
+introducedAt | str | 2026-10-07T09:30:33.775875
+variants | list | [1 items]
+variants[0] | list[1] | 
+variants[0].sku | str | EG050701ASTB99
+variants[0].price | float | 1214.0
+variants[0].profit | float | 200.0
+variants[0].discounts | list | [0 items]
+variants[0].thumbnail | str | https://media.taager.com/f7cf3f17-053b-4da8-9235-6492448faf17.jpg
+variants[0].description | dict | {...}
+variants[0].description.ar | str | عرض حامل استحمام الطفل + طبق دوار 360 درجة
+اسم المنتج
+عرض حامل استحمام الطفل + ط...
+variants[0].description.en | str | 1
+variants[0].specification | dict | {...}
+variants[0].specification.ar | str | مميزات العرض
+يجمع العرض بين منتجين للاستخدام اليومي مع الطفل: حامل للمساعدة أثنا...
+variants[0].specification.en | str | 1
+variants[0].images | list | [5 items]
+variants[0].images[0] | list[5] | 
+variants[0].videos | list | [0 items]
+variants[0].availability | str | available
+variants[0].isPrimary | bool | True
+variants[0].attributes | list | [0 items]
+variants[0].bundleItems | list | [2 items]
+variants[0].bundleItems[0] | list[2] | 
+variants[0].bundleItems[0].sku | str | EG050501PLAT99
+variants[0].bundleItems[0].quantity | int | 1
+variants[0].tieredPricing | list | [1 items]
+variants[0].tieredPricing[0] | list[1] | 
+variants[0].tieredPricing[0].quantity | int | 1
+variants[0].tieredPricing[0].price | float | 1214.0
+variants[0].tieredPricing[0].profit | float | 200.0

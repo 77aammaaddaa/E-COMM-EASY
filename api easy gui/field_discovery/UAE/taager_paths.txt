@@ -1,0 +1,36 @@
+categoryId | int | 408
+type | str | product
+categoryName | dict | {...}
+categoryName.ar | str | تابلتس
+categoryName.en | str | Tablets
+name | dict | {...}
+name.ar | str | • Tablet GT 40 - تابلت 10 بوصه بضمان عام 
+name.en | str | • Tablet GT 40 - تابلت 10 بوصه بضمان عام 
+country | str | ARE
+introducedAt | str | 2026-10-08T12:49:56.419105
+variants | list | [1 items]
+variants[0] | list[1] | 
+variants[0].sku | str | UA010302VB0099
+variants[0].price | float | 270.0
+variants[0].profit | float | 10.0
+variants[0].discounts | list | [0 items]
+variants[0].thumbnail | str | https://media.taager.com/b65313bd-76bf-4917-8866-f0fce214b4a0.png
+variants[0].description | dict | {...}
+variants[0].description.ar | str | المميزات:
+شاشة 10.1 إنش HD: توفر لك عرضاً واضحاً وألواناً مريحة للعين لمشاهدة ال...
+variants[0].description.en | str | 1
+variants[0].specification | dict | {...}
+variants[0].specification.ar | str | المميزات:
+شاشة 10.1 إنش HD: توفر لك عرضاً واضحاً وألواناً مريحة للعين لمشاهدة ال...
+variants[0].specification.en | str | 1
+variants[0].images | list | [2 items]
+variants[0].images[0] | list[2] | 
+variants[0].videos | list | [0 items]
+variants[0].availability | str | available
+variants[0].isPrimary | bool | True
+variants[0].attributes | list | [0 items]
+variants[0].tieredPricing | list | [1 items]
+variants[0].tieredPricing[0] | list[1] | 
+variants[0].tieredPricing[0].quantity | int | 1
+variants[0].tieredPricing[0].price | float | 270.0
+variants[0].tieredPricing[0].profit | float | 10.0

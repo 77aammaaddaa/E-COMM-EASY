@@ -1,0 +1,78 @@
+
+..on writing
+
+
+.env
+
+
+
+
+
+Api Keys 
+
+
+
+
+EGY : 
+
+tagger : 
+
+
+TAAGER_API_KEY=TK-Dh3Fn4ViG4StXV8P59lAkbeEfTjcC6ni9h6VGxrBDNfkAg-20260518161014-009416373A10D31649ABA00EB51585BC
+
+
+easy : 
+
+EASYORDERS_API_KEY=ab6d0b8f-a003-4da2-a3c1-7ff3b061b8e1
+
+
+
+
+
+
+
+
+KSA : 
+
+tagger : 
+
+
+TAAGER_API_KEY=TK-fKTgQ2w1I6u005oui2wy4lvgkfzqk_P95IydEk6HP3grdA-20261013130900-86BC00D714847C41F44EBCFFD7A45EAE
+
+
+easy : 
+
+
+EASYORDERS_API_KEY=337377e0-7f8e-481b-adb4-d0717fd277fd
+
+
+
+
+
+
+AUE : 
+
+
+
+tagger : 
+
+
+TAAGER_API_KEY=TK-HdxC1b5iLJleyONpUjCWivWgrNn_GeIiJfozYrv-4mwquA-20261012233211-B2652C33E3516E6C36B4247F6896B9C6
+
+
+easy : 
+
+
+EASYORDERS_API_KEY=db9b3e85-bb99-436f-a99f-99139e2e8922
+
+
+
+
+
+
+
+
+
+
+
+
