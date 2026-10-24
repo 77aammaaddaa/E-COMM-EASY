@@ -1,8 +1,8 @@
 {
   "use_sku_exact": true,
   "use_sku_signature": true,
-  "use_name_exact": true,
-  "use_name_fuzzy": true,
+  "use_name_exact": false,
+  "use_name_fuzzy": false,
   "name_fuzzy_min": 0.9,
   "min_confidence": 0.99,
   "archive_age_days": 1230,
@@ -10,8 +10,8 @@
   "learned_fields": [],
   "max_rpm": 40,
   "circuit_breaker_threshold": 5,
-  "active_country": "EGY",
-  "comparison_mode": "combined",
+  "active_country": "KSA",
+  "comparison_mode": "sku_only",
   "action_field": "stock",
   "restore_policy": {
     "only_if_tvs_zeroed": true,

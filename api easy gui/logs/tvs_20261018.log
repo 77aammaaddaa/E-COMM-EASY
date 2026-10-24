@@ -1,0 +1,902 @@
+[2026-10-18 15:28:54] [INFO   ] [MainThread] 🌍 الدولة → مصر (EGY) (iso=EGY, rpm=40)
+[2026-10-18 15:28:54] [INFO   ] [MainThread] TVS v10.1 بدأ — المعمارية الموديولية | 12:28:54 UTC
+[2026-10-18 15:28:54] [INFO   ] [MainThread] 🌍 الدول المتاحة:
+  ● مصر (EGY)  (iso=EGY) RPM=40
+  ○ السعودية (KSA)  (iso=SAU) RPM=40
+  ○ الإمارات (UAE)  (iso=ARE) RPM=40
+[2026-10-18 15:29:01] [INFO   ] [MainThread] 🌍 الدولة → السعودية (KSA) (iso=SAU, rpm=40)
+[2026-10-18 15:29:12] [INFO   ] [MainThread] سحب Taager...
+[2026-10-18 15:29:17] [INFO   ] [pull-tg] Taager page 2/60 — total 100
+[2026-10-18 15:29:18] [INFO   ] [pull-tg] Taager page 3/60 — total 150
+[2026-10-18 15:29:19] [INFO   ] [pull-tg] Taager page 4/60 — total 200
+[2026-10-18 15:29:21] [INFO   ] [pull-tg] Taager page 5/60 — total 250
+[2026-10-18 15:29:25] [INFO   ] [pull-tg] Taager page 7/60 — total 300
+[2026-10-18 15:29:26] [INFO   ] [pull-tg] Taager page 6/60 — total 350
+[2026-10-18 15:29:27] [INFO   ] [pull-tg] Taager page 8/60 — total 400
+[2026-10-18 15:29:27] [INFO   ] [pull-tg] Taager page 9/60 — total 450
+[2026-10-18 15:29:29] [INFO   ] [pull-tg] Taager page 10/60 — total 500
+[2026-10-18 15:29:30] [INFO   ] [pull-tg] Taager page 11/60 — total 550
+[2026-10-18 15:29:31] [INFO   ] [pull-tg] Taager page 12/60 — total 600
+[2026-10-18 15:29:34] [INFO   ] [pull-tg] Taager page 13/60 — total 650
+[2026-10-18 15:29:35] [INFO   ] [pull-tg] Taager page 14/60 — total 700
+[2026-10-18 15:29:36] [INFO   ] [pull-tg] Taager page 15/60 — total 750
+[2026-10-18 15:29:38] [INFO   ] [pull-tg] Taager page 16/60 — total 799
+[2026-10-18 15:29:39] [INFO   ] [pull-tg] Taager page 17/60 — total 849
+[2026-10-18 15:29:41] [INFO   ] [pull-tg] Taager page 18/60 — total 899
+[2026-10-18 15:29:42] [INFO   ] [pull-tg] Taager page 19/60 — total 949
+[2026-10-18 15:29:43] [INFO   ] [pull-tg] Taager page 20/60 — total 999
+[2026-10-18 15:29:45] [INFO   ] [pull-tg] Taager page 21/60 — total 1049
+[2026-10-18 15:29:47] [INFO   ] [pull-tg] Taager page 22/60 — total 1099
+[2026-10-18 15:29:49] [INFO   ] [pull-tg] Taager page 23/60 — total 1149
+[2026-10-18 15:29:50] [INFO   ] [pull-tg] Taager page 24/60 — total 1199
+[2026-10-18 15:29:52] [INFO   ] [pull-tg] Taager page 25/60 — total 1249
+[2026-10-18 15:29:52] [INFO   ] [pull-tg] Taager page 26/60 — total 1299
+[2026-10-18 15:29:54] [INFO   ] [pull-tg] Taager page 27/60 — total 1349
+[2026-10-18 15:29:55] [INFO   ] [pull-tg] Taager page 28/60 — total 1399
+[2026-10-18 15:29:57] [INFO   ] [pull-tg] Taager page 29/60 — total 1449
+[2026-10-18 15:29:59] [INFO   ] [pull-tg] Taager page 30/60 — total 1499
+[2026-10-18 15:30:00] [INFO   ] [pull-tg] Taager page 31/60 — total 1549
+[2026-10-18 15:30:02] [INFO   ] [pull-tg] Taager page 32/60 — total 1599
+[2026-10-18 15:30:03] [INFO   ] [pull-tg] Taager page 33/60 — total 1649
+[2026-10-18 15:30:05] [INFO   ] [pull-tg] Taager page 34/60 — total 1699
+[2026-10-18 15:30:06] [INFO   ] [pull-tg] Taager page 35/60 — total 1749
+[2026-10-18 15:30:10] [INFO   ] [pull-tg] Taager page 37/60 — total 1799
+[2026-10-18 15:30:11] [INFO   ] [pull-tg] Taager page 38/60 — total 1849
+[2026-10-18 15:30:11] [INFO   ] [pull-tg] Taager page 36/60 — total 1899
+[2026-10-18 15:30:13] [INFO   ] [pull-tg] Taager page 39/60 — total 1949
+[2026-10-18 15:30:16] [INFO   ] [pull-tg] Taager page 40/60 — total 1999
+[2026-10-18 15:30:20] [INFO   ] [pull-tg] Taager page 43/60 — total 2049
+[2026-10-18 15:30:21] [INFO   ] [pull-tg] Taager page 45/60 — total 2097
+[2026-10-18 15:30:23] [INFO   ] [pull-tg] Taager page 44/60 — total 2147
+[2026-10-18 15:30:24] [INFO   ] [pull-tg] Taager page 46/60 — total 2197
+[2026-10-18 15:30:27] [INFO   ] [pull-tg] Taager page 48/60 — total 2247
+[2026-10-18 15:30:27] [INFO   ] [pull-tg] Taager page 47/60 — total 2296
+[2026-10-18 15:30:28] [INFO   ] [pull-tg] Taager page 49/60 — total 2346
+[2026-10-18 15:30:29] [INFO   ] [pull-tg] Taager page 50/60 — total 2396
+[2026-10-18 15:30:30] [INFO   ] [pull-tg] Taager page 51/60 — total 2446
+[2026-10-18 15:30:32] [INFO   ] [pull-tg] Taager page 52/60 — total 2496
+[2026-10-18 15:30:34] [INFO   ] [pull-tg] Taager page 53/60 — total 2546
+[2026-10-18 15:30:35] [INFO   ] [pull-tg] Taager page 54/60 — total 2596
+[2026-10-18 15:30:36] [INFO   ] [pull-tg] Taager page 55/60 — total 2646
+[2026-10-18 15:30:38] [INFO   ] [pull-tg] Taager page 56/60 — total 2696
+[2026-10-18 15:30:39] [INFO   ] [pull-tg] Taager page 57/60 — total 2746
+[2026-10-18 15:30:41] [INFO   ] [pull-tg] Taager page 58/60 — total 2796
+[2026-10-18 15:30:43] [INFO   ] [pull-tg] Taager page 59/60 — total 2845
+[2026-10-18 15:30:44] [INFO   ] [pull-tg] Taager page 60/60 — total 2879
+[2026-10-18 15:32:34] [INFO   ] [MainThread] سحب EasyOrders...
+[2026-10-18 15:32:35] [INFO   ] [pull-tg] Taager page 41/60 — total 2929
+[2026-10-18 15:32:36] [INFO   ] [pull-eo] EO page 1 — total 100 (+100)
+[2026-10-18 15:32:36] [INFO   ] [pull-eo] EO page 2 — total 200 (+100)
+[2026-10-18 15:32:36] [INFO   ] [pull-tg] Taager page 42/60 — total 2979
+[2026-10-18 15:32:36] [INFO   ] [pull-tg] ✅ Taager: 2984 SKU (total=2984) في 204.5s
+[2026-10-18 15:32:39] [INFO   ] [pull-eo] EO page 3 — total 300 (+100)
+[2026-10-18 15:32:42] [INFO   ] [pull-eo] EO page 4 — total 301 (+1)
+[2026-10-18 15:32:42] [INFO   ] [pull-eo] ✅ EasyOrders: 301 في 8.7s
+[2026-10-18 15:32:49] [INFO   ] [MainThread] 💾 تم حفظ الإعدادات
+[2026-10-18 15:32:49] [INFO   ] [MainThread] 🔍 مقارنة 301 × 2984 (نمط=sku_only)
+[2026-10-18 15:32:49] [INFO   ] [compare] Compared 100/301...
+[2026-10-18 15:32:49] [INFO   ] [compare] Compared 200/301...
+[2026-10-18 15:32:49] [INFO   ] [compare] Compared 300/301...
+[2026-10-18 15:32:49] [INFO   ] [MainThread] ✅ انتهت المقارنة في 0.0s — صفر:0 استعادة:0 مراجعة:300
+[2026-10-18 15:33:01] [INFO   ] [MainThread] Backup: before_import_20261018_123301
+[2026-10-18 15:33:05] [INFO   ] [import] [1/2978] ❌ طقم جلسة رحلات وكشتات قابلة للطي (طاولة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:07] [INFO   ] [import] [4/2978] ❌ مجموعة محبي العناية بالبشرة (جهاز شد الب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:09] [INFO   ] [import] [5/2978] ❌ الكشاف المشبك بالطاقة الشمسية بسعر جملة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:09] [INFO   ] [import] [6/2978] ❌ لمبة تخييم ورحلات LED قابلة للشحن بـ USB | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:11] [INFO   ] [import] [7/2978] ❌ منظم مناشف وأدوات بالشفط – تركيب بدون حف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:12] [INFO   ] [import] [8/2978] ❌ زهور زينة بالطاقة الشمسية تضيء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:14] [INFO   ] [import] [3/2978] ❌ مشترك جنب الحائط  من دينكس الأصلى ضمان ع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:14] [INFO   ] [import] [9/2978] ❌ وسادات حماية وأرجل الأثاث لتسهيل النقل و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:15] [INFO   ] [import] [10/2978] ❌ شريط لاصق ذو وجهين قوي مدعم بشبكة لزجة + | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:17] [INFO   ] [import] [11/2978] ❌ رول مناديل مايكروفايبر قابلة لاعادة الاس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:18] [INFO   ] [import] [12/2978] ❌ منظف بخار بضمان عامين TAG(داخل البوكس هد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:20] [INFO   ] [import] [13/2978] ❌ مكنسة روبوت ذكية للكنس والمسح 2 في 1 (دا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:21] [INFO   ] [import] [14/2978] ❌ مجفف الملابس السحري 2 في 1 بضمان عامين T | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:23] [INFO   ] [import] [15/2978] ❌ أحواض شرب الأغنام البلاستيكية ومعدات سقي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:24] [INFO   ] [import] [2/2978] ❌ رش طلاء لاسلكي 48 فولت مع بطاريتين – مسد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:24] [INFO   ] [import] [16/2978] ❌ ممسحة كهربائية دوارة لاسلكية مزودة ببخاخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:26] [INFO   ] [import] [17/2978] ❌ منظم صحون سحاب لدولاب المطبخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:27] [INFO   ] [import] [18/2978] ❌ مصحح أصابع القدم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:29] [INFO   ] [import] [19/2978] ❌ فواحة بركانية عطرية ومرطبة للهواء بإضاءة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:30] [INFO   ] [import] [20/2978] ❌ شريط الدعم الرياضي للعضلات والمفاصل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:32] [INFO   ] [import] [21/2978] ❌ لمبة رحلات وتخييم بالطاقة الشمسية مع خطا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:33] [INFO   ] [import] [22/2978] ❌ ماكينة الخياطة المحمولة الجيب الذكية الس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:35] [INFO   ] [import] [23/2978] ❌ موقد غاز بقوة 2000 واط محمول للرحلات وال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:36] [INFO   ] [import] [24/2978] ❌ لاصقات ازالة مسامير القدم و الثأليل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:38] [INFO   ] [import] [25/2978] ❌ حقيبة ظهر مقاومة للماء (للكشتات والسفر ) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:39] [INFO   ] [import] [26/2978] ❌ مصفف الشعر الذكي – من شعر ناعم لويفي في  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:41] [INFO   ] [import] [27/2978] ❌ سلة مهملات صغيرة ومخصصة للسيارة - محمولة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:42] [INFO   ] [import] [28/2978] ❌ حبل غسيل جداري يمتد حتى 4.2 متر – موفر ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:44] [INFO   ] [import] [29/2978] ❌ ركوة قهوة تركية كهربائية(Ruay ) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:45] [INFO   ] [import] [30/2978] ❌ انتركم ذكي بكاميرا وإنتركم لاسلكي متعدد  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:47] [INFO   ] [import] [31/2978] ❌ سرير هزاز للنوم، ومهد وأرجوحة مريحة للرض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:48] [INFO   ] [import] [32/2978] ❌ طقم أدوات الحدائق 4 في 1 4 أدوات لحديقتك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:50] [INFO   ] [import] [33/2978] ❌ اضاءة النجوم + 12 فيلم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:51] [INFO   ] [import] [34/2978] ❌ جهاز شي ان لتكثيف الشعر في دقائق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:53] [INFO   ] [import] [35/2978] ❌ عرض 4 بخاخات نانو طارد للماء والأوساخ لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:54] [INFO   ] [import] [36/2978] ❌ الجل الصيني للجسم لتقشير لطيف و إزالة ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:56] [INFO   ] [import] [37/2978] ❌ علاج طبيعي بالأعشاب للشعر الأبيض و تحويل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:57] [INFO   ] [import] [38/2978] ❌ عربة أطفال محمولة للسفر الجديدة بضمان سن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:33:59] [INFO   ] [import] [39/2978] ❌ Devil Eye LED  مصباح تحذير | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:00] [INFO   ] [import] [40/2978] ❌ أضواء LED لاسلكية متعددة الألوان للسيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:02] [INFO   ] [import] [41/2978] ❌ باقة المنزل الذكي (• الخلاط الألماني الأ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:03] [INFO   ] [import] [42/2978] ❌ سورد برو ملمع بودي للسيارة 250مل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:05] [INFO   ] [import] [43/2978] ❌ بروجيكتور النجوم والمجرة يعمل عبر USB | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:06] [INFO   ] [import] [44/2978] ❌ • تابلت SU18 + مجموعة هدايا (ضمان عام) 9 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:08] [INFO   ] [import] [45/2978] ❌ باقة مطبخي الذكي(موقد سيراميك ذكي متعدد  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:09] [INFO   ] [import] [46/2978] ❌ قطرات النضارة من إكوال بيري (Eqqual Berr | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:11] [INFO   ] [import] [47/2978] ❌ كريم ريتينال بديل البوتوكس لشد البشرة 15 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:12] [INFO   ] [import] [48/2978] ❌ ميكرسكوب بشاشة عالى الجودة ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:14] [INFO   ] [import] [49/2978] ❌ معجون مارفس: الحل النهائي لعقدة الأسنان  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:15] [INFO   ] [import] [50/2978] ❌ فرشاة النظافة الفورية: الحل الجذري لإنها | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:17] [INFO   ] [import] [51/2978] ❌ بخاخ علاج فعال للقمل امن للاطفال والكبار | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:18] [INFO   ] [import] [52/2978] ❌ كرسي طعام أطفال 3 في 1 قابل للتعديل والط | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:20] [INFO   ] [import] [53/2978] ❌ نعل داخلي رياضي مريح وعالي الجودة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:21] [INFO   ] [import] [54/2978] ❌ شفاط ومروحة متنقلة 2 في 1 مقاس 4 بوصة بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:23] [INFO   ] [import] [55/2978] ❌ عرض قطعتين شريط لاصق ذو وجهين قوي جداً م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:24] [INFO   ] [import] [56/2978] ❌ أداة تدليك محمولة للساقين 9 بكرات-لعلاج  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:26] [INFO   ] [import] [57/2978] ❌ عرض جهاز المساج لتخفيف الام الكتف والرقب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:27] [INFO   ] [import] [58/2978] ❌ صفاية صحون دورين مع مجرى لتصريف الماء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:29] [INFO   ] [import] [59/2978] ❌ رشاش الحنفية متعدد الاستخدامات للمطبخ وا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:30] [INFO   ] [import] [60/2978] ❌ داش كام للسيارة 4 قنوات بدقة HD 1080P  م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:32] [INFO   ] [import] [61/2978] ❌ مصفاة زاوية لحوض المطبخ(3 قطع في العبوه  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:33] [INFO   ] [import] [62/2978] ❌ عرض الراحة في كل المواسم (مبرد ساخن وبار | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:35] [INFO   ] [import] [63/2978] ❌ شفاط ومروحة متنقلة 2 في 1 مقاس 4 بوصة بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:36] [INFO   ] [import] [64/2978] ❌ علاقة ملابس ومفاتيح جدارية بـ 4 خطافات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:38] [INFO   ] [import] [65/2978] ❌ فرشاة تنظيف الصحون مع موزع صابون وقاعدة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:39] [INFO   ] [import] [66/2978] ❌ عرض هدايا المملكة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:41] [INFO   ] [import] [67/2978] ❌ مصباح يدوي صغير بالأشعة فوق البنفسجية ول | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:42] [INFO   ] [import] [68/2978] ❌ لعبة سيف ضوئي مزدوج الرأس قابل للسحب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:44] [INFO   ] [import] [69/2978] ❌ طائرة دوارة K600 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:45] [INFO   ] [import] [70/2978] ❌ عصا التصفيف الاحترافية لتموجات مثالية في | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:47] [INFO   ] [import] [71/2978] ❌ عرض قطعتين ( مسند ظهر ومقعد طبي لدعم الع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:48] [INFO   ] [import] [72/2978] ❌ بطارية ليثيوم Mutian MT-fx بجهد 48 فولت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:50] [INFO   ] [import] [73/2978] ❌ ماكينة حلاقة صغيرة محمولة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:51] [INFO   ] [import] [74/2978] ❌ لاصقة سحب سموم الجسم من القدمين KINOKI | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:53] [INFO   ] [import] [75/2978] ❌ باندل الراحة الشاملة للمفاصل والساقين: ج | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:54] [INFO   ] [import] [76/2978] ❌ كوايه بخار لا سلكية مع قاعدة 2200 واط بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:56] [INFO   ] [import] [77/2978] ❌ باقة العناية المتكاملة بالسيارة 3 في 1 – | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:57] [INFO   ] [import] [78/2978] ❌ بكج سادوور الذهبي بالكولاجين لمحاربة الت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:34:59] [INFO   ] [import] [79/2978] ❌ مشط للشعر مع منفذ لإضافة الزيوت وتوزيعها | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:00] [INFO   ] [import] [80/2978] ❌ حبيبات مسلك البالوعات والمواسير وسريع إذ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:02] [INFO   ] [import] [81/2978] ❌ ليفة شي ان السيليكونية لازالة الجلد المي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:03] [INFO   ] [import] [82/2978] ❌ كوايه بخار لا سلكية مع قاعدة 2200 واط بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:05] [INFO   ] [import] [83/2978] ❌ مجموعة السبا والتقشير الفاخرة (Ultimate  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:06] [INFO   ] [import] [84/2978] ❌ منشار كهربائي لاسلكي مع مقص تقليم أشجار | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:08] [INFO   ] [import] [85/2978] ❌ كريم ماديكا كريم تايم ريفيرس سينتيلا أسي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:09] [INFO   ] [import] [86/2978] ❌ عرض البشرة الحريرية: مقشر الخوخ الكوري & | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:11] [INFO   ] [import] [87/2978] ❌ باندل العناية والتصفيف المتكامل: مصفف ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:12] [INFO   ] [import] [88/2978] ❌ عرض 2 زيت الأعشاب الهندية لحماية الشعر م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:14] [INFO   ] [import] [89/2978] ❌ شريط اصلاح مطاطي قوي مقاوم للماء من هايت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:15] [INFO   ] [import] [90/2978] ❌ مجموعة العناية المتكاملة بالقدمين – مزيل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:17] [INFO   ] [import] [91/2978] ❌ باكدج الطلعات (موقد سيراميك مع مصدر طاقة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:18] [INFO   ] [import] [92/2978] ❌ مجموعة الكولاجين المتكاملة للعناية بالبش | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:20] [INFO   ] [import] [93/2978] ❌ بكج العناية والطاقة للسيارة 2 في 1: أداة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:21] [INFO   ] [import] [94/2978] ❌ عرض 3 بديل الصالونات: جوارب العناية المك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:23] [INFO   ] [import] [95/2978] ❌ عرض 2 بديل الصالونات: جوارب العناية المك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:24] [INFO   ] [import] [96/2978] ❌ كاميرا مراقبة السيارة ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:26] [INFO   ] [import] [97/2978] ❌ شريط الإضاءة الذكي بمستشعر حركة من Ruay  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:27] [INFO   ] [import] [98/2978] ❌ مكبر صوت بلوتوث محمول بتصميم مكعبات ليغو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:29] [INFO   ] [import] [99/2978] ❌ مكبر صوت بشاشة تاتش ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:30] [INFO   ] [import] [100/2978] ❌ مصابيح أمامية بتصميم عدسة عين الشيطان | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:32] [INFO   ] [import] [101/2978] ❌ وعاء قلي عميق ستانلس ستيل مع شبكة تصفية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:33] [INFO   ] [import] [102/2978] ❌ بديل الصالونات: جوارب العناية المكثفة لت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:35] [INFO   ] [import] [103/2978] ❌ مفرمة اللحوم و الخضروات 3 لتر بضمان عامي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:36] [INFO   ] [import] [104/2978] ❌ مصيدة الذباب والحشرات الطائرة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:38] [INFO   ] [import] [105/2978] ❌ مصفاة المقليات الاحترافية – قلي وتصفية ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:39] [INFO   ] [import] [106/2978] ❌ أدوات باديكير منزلية: جهاز كهربائي للعنا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:41] [INFO   ] [import] [107/2978] ❌ غسالة توربين صغيرة محمولة للمواعين والمل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:42] [INFO   ] [import] [108/2978] ❌ شريط مطاطي عازل للأبواب والنوافذ مانع لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:44] [INFO   ] [import] [109/2978] ❌ مشترك المكتب ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:45] [INFO   ] [import] [110/2978] ❌ مصباح عمل LED للسيارات (مقاس 3 بوصات، 12 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:47] [INFO   ] [import] [111/2978] ❌ وعاء مقلاة عميقة من سالتلاس مع سلة ومصفا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:48] [INFO   ] [import] [112/2978] ❌ مبرد الكعبين الكريستالي لإزالة الخشونة و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:50] [INFO   ] [import] [113/2978] ❌ حامل جداري مزدوج لفرش الاسنان والمعجون و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:51] [INFO   ] [import] [114/2978] ❌ مسند ظهر ومقعد طبي لدعم العمود الفقري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:53] [INFO   ] [import] [115/2978] ❌ جهاز تنقية هواء ذكي بيدعم الاتصال بالواي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:54] [INFO   ] [import] [116/2978] ❌ مصباح قنديل البحر المضيء (LED) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:56] [INFO   ] [import] [117/2978] ❌ لاصق عازل للماء شفاف وقوي المتانة (مع فر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:57] [INFO   ] [import] [118/2978] ❌ باقة السيارة المتكاملة | داش كام 3 رؤية  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:35:59] [INFO   ] [import] [119/2978] ❌ مجموعة السبا والتقشير الفاخرة (Ultimate  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:00] [INFO   ] [import] [120/2978] ❌ مجموعة ترتيب وتصفية حوض المطبخ (حامل إسف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:02] [INFO   ] [import] [121/2978] ❌ تليفون ارضى بانتنا الحديث | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:03] [INFO   ] [import] [122/2978] ❌ مقص تقليم لاسلكي 88 فولت، 4000 مللي أمبي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:05] [INFO   ] [import] [123/2978] ❌ ورق جدران وتجليد لتجديد البلاط القديم بد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:06] [INFO   ] [import] [124/2978] ❌ مجموعة التقنية الكورية لإنبات الشعر: كاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:08] [INFO   ] [import] [125/2978] ❌ عرض التوفير والتجديد:3 قطعة شامبو Bubble | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:09] [INFO   ] [import] [126/2978] ❌ مجموعة العناية والتجديد: 2 شامبو صبغة Bu | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:11] [INFO   ] [import] [127/2978] ❌ مجموعة العناية والتجديد شامبو صبغة Bubbl | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:12] [INFO   ] [import] [128/2978] ❌ مجموعة السبا والتقشير الفاخرة (Ultimate  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:14] [INFO   ] [import] [129/2978] ❌ رف ومنظم تخزين للمطبخ والحمام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:15] [INFO   ] [import] [130/2978] ❌ كواية السفر و الطلعات القابلة للطي + هدي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:17] [INFO   ] [import] [131/2978] ❌ باقة المطبخ العصري المتكاملة(موقد سيرامي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:18] [INFO   ] [import] [132/2978] ❌ عرض 2 من سيروم إنبات الشعر الكوري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:20] [INFO   ] [import] [133/2978] ❌ خيمة الكشتات العائلية أوتوماتيكية، تتسع  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:21] [INFO   ] [import] [134/2978] ❌ عرض 3 قطع زيت الورد الوردي - المحفز الطب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:23] [INFO   ] [import] [135/2978] ❌ مجموعة العلاج المكثف للمفاصل والعضلات (ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:24] [INFO   ] [import] [136/2978] ❌ مبرد و دفاية و مجفف 3 في 1 بضمان عامين + | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:26] [INFO   ] [import] [137/2978] ❌ لعبة ثعبان جشع مغناطيسية تعمل بالتحكم عن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:27] [INFO   ] [import] [138/2978] ❌ كشاف يدوي مزدوج الرأس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:29] [INFO   ] [import] [139/2978] ❌ كرسي أطفال مرتفع متعدد الوظائف وقابل للط | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:30] [INFO   ] [import] [140/2978] ❌ فرشاة الشعر الصغيرة المزدوجة 3 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:32] [INFO   ] [import] [141/2978] ❌ سيروم إنبات الشعر الكوري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:33] [INFO   ] [import] [142/2978] ❌ تونر للوجه مناديل تنقية الجسم TXA | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:35] [INFO   ] [import] [143/2978] ❌ جهاز لتخفيف الحساسية واحتقان الجيوب بضوء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:36] [INFO   ] [import] [144/2978] ❌ ماكينة الحلاقة النسائية من شيجلام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:38] [INFO   ] [import] [145/2978] ❌ مشط للشعر مع منفذ لإضافة الزيوت وتوزيعها | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:39] [INFO   ] [import] [146/2978] ❌ باقة "النظافة المزدوجة(منظف البخار بـ 10 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:41] [INFO   ] [import] [147/2978] ❌ أداة تدليك من حجر اليشم الطبيعي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:42] [INFO   ] [import] [148/2978] ❌ زيت الورد الوردي - المحفز الطبيعي للبشرة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:44] [INFO   ] [import] [149/2978] ❌ "باندل الطبخ الصحي المتكامل: قلاية TAG ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:45] [INFO   ] [import] [150/2978] ❌ مصباح عمل LED محمول قابل لإعادة الشحن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:47] [INFO   ] [import] [151/2978] ❌ ممسحة كهربائية دوارة لاسلكية مزودة ببخاخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:48] [INFO   ] [import] [152/2978] ❌ لصقات الديتوكس وحرق الدهون (تدمج بين حل  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:50] [INFO   ] [import] [153/2978] ❌ مناشف تنظيف الشعر المحمولة بدون شطف - تت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:51] [INFO   ] [import] [154/2978] ❌ جهاز ياسمينة ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:53] [INFO   ] [import] [155/2978] ❌ سبيكر حديث ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:54] [INFO   ] [import] [156/2978] ❌ إضاءة لا توب ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:56] [INFO   ] [import] [157/2978] ❌ ماكينة عد النقود الحديثة ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:57] [INFO   ] [import] [158/2978] ❌ مُخلّص الانتفاخ (Puff-Free): السر وراء ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:36:59] [INFO   ] [import] [159/2978] ❌ كاميرا ثنائية حديثة عالية الجودة ضمان عا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:00] [INFO   ] [import] [160/2978] ❌ مبرد جوال وبور بنك ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:02] [INFO   ] [import] [161/2978] ❌ فرشاة الإنجاز السريع: الحل الأمثل لاختصا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:03] [INFO   ] [import] [162/2978] ❌ فرشاة فرد الشعر الحلقية +• قفاز واقي الح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:05] [INFO   ] [import] [163/2978] ❌ بكرة سلك  50 متر بمشترك ضمان عام صناعة أ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:06] [INFO   ] [import] [164/2978] ❌ باقة العناية بالسيارة 3 في 1 | دريل BOSS | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:08] [INFO   ] [import] [165/2978] ❌ بكج ساكورا الوردي بفيتامين سي لتفتيح مضا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:09] [INFO   ] [import] [166/2978] ❌ باقة الراحة المنزليه الكامله ( مجفف ملاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:11] [INFO   ] [import] [167/2978] ❌ صانعة اسبريسو بصب مباشر للكوب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:12] [INFO   ] [import] [168/2978] ❌ مكنسة جاف و رطب  ونفخ  من راف بضمان عامي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:14] [INFO   ] [import] [169/2978] ❌ ماكينة حلاقة كيمي ديجيتال KM-1840 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:15] [INFO   ] [import] [170/2978] ❌ محول CarPlay اللاسلكي الجديد (4 في 1) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:17] [INFO   ] [import] [171/2978] ❌ الباقة الثلاثية المتكاملة بضمان عامين (م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:18] [INFO   ] [import] [172/2978] ❌ مكنسة جاف و رطب ونفخ من راف بضمان عامين  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:20] [INFO   ] [import] [173/2978] ❌ مضخة شفط ديزل محمولة تعمل بتيار مستمر 12 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:21] [INFO   ] [import] [174/2978] ❌ لعبة كرة قدم طاولة للأطفال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:23] [INFO   ] [import] [175/2978] ❌ بكرة خرطوم قابلة للتثبيت على الحائط بطول | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:24] [INFO   ] [import] [176/2978] ❌ فرشاة تنظيف شواية كهربائية خارجية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:26] [INFO   ] [import] [177/2978] ❌ مقلاع سوبين مصنوع من سبائك الألومنيوم ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:27] [INFO   ] [import] [178/2978] ❌ شريط لاصق ذو وجهين قوي مدعم بشبكة لزجة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:29] [INFO   ] [import] [179/2978] ❌ بوابة حاجز للأطفال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:30] [INFO   ] [import] [180/2978] ❌ أداة إصلاح الانبعاج | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:32] [INFO   ] [import] [181/2978] ❌ بخاخ تبريد فوري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:33] [INFO   ] [import] [182/2978] ❌ كريم مرمم للبشرة لازالة علامات تمدد الجل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:35] [INFO   ] [import] [183/2978] ❌ ستيك حماية من الشمس للشفاه و الوجنتين لو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:36] [INFO   ] [import] [184/2978] ❌ مصباح LED للسيارة مع جهاز تحكم عن بعد لا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:38] [INFO   ] [import] [185/2978] ❌ شرائط تبييض الأسنان V34 - أربعة عشر قطعة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:39] [INFO   ] [import] [186/2978] ❌ مكواة فرد الشعر بالبخار مع 5 إعدادات للح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:42] [INFO   ] [import] [188/2978] ❌ أغطية مقاعد من الفرو  مناسبة لجميع أنواع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:44] [INFO   ] [import] [189/2978] ❌ مكنسة كهربائية  صغيرة محمولة عالية الجود | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:52] [INFO   ] [import] [190/2978] ❌ مجموعة بناء حصون للأطفال، 88 قطعة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:54] [INFO   ] [import] [191/2978] ❌ رأس دوش عالي الضغط مع رؤوس سيليكونية للت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:55] [INFO   ] [import] [187/2978] ❌ مصفف الكيرلي الاحترافي بالدوران العكسي م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:57] [INFO   ] [import] [192/2978] ❌ لانش بوكس حراري محمول 4 أوعية ستانلس ستي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:37:58] [INFO   ] [import] [193/2978] ❌ كوايه بخار لا سلكية مع قاعدة 2200 واط بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:00] [INFO   ] [import] [194/2978] ❌ قلاية هوائية كريسبي بقاعدة زجاجية 4 وظائ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:01] [INFO   ] [import] [195/2978] ❌ روبوت تنظيف الزجاج والنوافذ الكهربائي TA | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:03] [INFO   ] [import] [196/2978] ❌ قطاعة خضروات كهربائية بضمان عامين(TAG) م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:05] [INFO   ] [import] [197/2978] ❌ منظف بخار بضمان عامين TAG | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:06] [INFO   ] [import] [198/2978] ❌ مجفف الملابس السحري 2 في 1 بضمان عامين T | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:07] [INFO   ] [import] [199/2978] ❌ ماكينة لحام TAG WeldMaster 500 بقدرة 120 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:09] [INFO   ] [import] [200/2978] ❌ برادة طاولة بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:11] [INFO   ] [import] [201/2978] ❌ كرسي طعام أطفال 3 في 1 قابل للتعديل والط | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:12] [INFO   ] [import] [202/2978] ❌ باقة الحماية المتكاملة من الحشرات (أقراص | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:13] [INFO   ] [import] [203/2978] ❌ لوح طاقة شمسية قابل للطي للبر والتخييم - | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:15] [INFO   ] [import] [204/2978] ❌ الجيم واللياقة (Fitness) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:17] [INFO   ] [import] [205/2978] ❌ باقة التوفير 4 منتجات لمطبخك (40 قطعة من | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:18] [INFO   ] [import] [206/2978] ❌ 🧴 العناية بالبشرة (Skincare) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:19] [INFO   ] [import] [207/2978] ❌ سماعة الجوال الحديثة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:21] [INFO   ] [import] [208/2978] ❌ عرض العناية بالقدمين المتكامل(بخاخ العنا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:23] [INFO   ] [import] [209/2978] ❌ طاولة متعددة الاستخدامات الحديثة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:24] [INFO   ] [import] [210/2978] ❌ مانع سقوط الجوال ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:25] [INFO   ] [import] [211/2978] ❌ portable hd digital microscope USB elect | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:27] [INFO   ] [import] [212/2978] ❌ جهاز المراقبة  والتتبع الحديث بدون واى ف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:28] [INFO   ] [import] [213/2978] ❌ جهاز الامن لكشف المعادن ضمان عام ارخص سع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:30] [INFO   ] [import] [214/2978] ❌ كاميرا عقلة الاصبع ضمان عام وسعر جملة لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:31] [INFO   ] [import] [215/2978] ❌ ليفة أفريقية شبكية لتقشير و ازالة الجلد  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:33] [INFO   ] [import] [216/2978] ❌ لوح اهتزاز للمساج وخسارة الوزن من DENX – | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:34] [INFO   ] [import] [217/2978] ❌ كوايه بخار لا سلكية مع قاعدة 2200 واط بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:36] [INFO   ] [import] [218/2978] ❌ (عربة أطفال) 3 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:37] [INFO   ] [import] [219/2978] ❌ عرض3 ستيك حماية من الشمس للشفاه و الوجنت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:39] [INFO   ] [import] [220/2978] ❌ عرض 2 ستيك حماية من الشمس للشفاه و الوجن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:41] [INFO   ] [import] [221/2978] ❌ شاحن بطاريات ذكي وعالي الكفاءة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:42] [INFO   ] [import] [222/2978] ❌ كاب العلاج الضوئي المتقدم لتحفيز بصيلات  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:43] [INFO   ] [import] [223/2978] ❌ كرسي و سرير الحديقة المريح قابل للطى مع  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:45] [INFO   ] [import] [224/2978] ❌ كشاف كبير الحجم 15 عدسة بالطاقة الشمسية  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:46] [INFO   ] [import] [225/2978] ❌ مجموعة البر والطلعات ( 2 كراسي مع طاولة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:48] [INFO   ] [import] [226/2978] ❌ جهاز الضغط الهوائي الحراري لتخفيف الشد و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:49] [INFO   ] [import] [227/2978] ❌ جهاز تصفيف وتمويج الشعر الحراري (فير وفر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:51] [INFO   ] [import] [228/2978] ❌ باقة حماية وخدمة الطريق المتكاملة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:52] [INFO   ] [import] [229/2978] ❌ وسادة مريحة لدعم الصدر والوجه | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:54] [INFO   ] [import] [230/2978] ❌ عازل مائي شفاف مانع للتسرب مع فرشاة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:55] [INFO   ] [import] [231/2978] ❌ مشابك تثبيت ملاءة السرير (عدد 4) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:57] [INFO   ] [import] [232/2978] ❌ منظم ملابس معلق للدولاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:38:58] [INFO   ] [import] [233/2978] ❌ جهاز مساج الوجه للتصريف اللمفاوي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:00] [INFO   ] [import] [234/2978] ❌ (الحزام الطبي الهوائي لفك الضغط عن الفقر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:01] [INFO   ] [import] [235/2978] ❌ فرشاة التمليس الحراري للشعر المنفوش بتقن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:03] [INFO   ] [import] [236/2978] ❌ جهاز التنحيف المحمول بالضوء الاحمر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:04] [INFO   ] [import] [237/2978] ❌ المدلك الالي بالحرارة لمعالجة تصلب وتشنج | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:06] [INFO   ] [import] [238/2978] ❌ زيت الأعشاب الهندية لحماية الشعر من تساق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:07] [INFO   ] [import] [239/2978] ❌ عرض 2 جهاز قياس الضغط الإلكترونى, ضمان 3 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:09] [INFO   ] [import] [240/2978] ❌ عرض جهاز الضغط الاليكتروني مع جهاز قياس  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:11] [INFO   ] [import] [241/2978] ❌ عرض 2 من جهاز قياس الضغط الإلكترونى دجيت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:12] [INFO   ] [import] [242/2978] ❌ جهاز الساونا البخاري لعلاج جلد الوزة الم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:13] [INFO   ] [import] [243/2978] ❌ جهاز العلاج بالضغط الهوائي للساقين | لتخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:15] [INFO   ] [import] [244/2978] ❌ مصفف الشعر المزدوج 2 في 1 (برأسين للتبدي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:16] [INFO   ] [import] [245/2978] ❌ مصفف الشعر المزدوج 2 في 1 (برأسين للتبدي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:18] [INFO   ] [import] [246/2978] ❌ عرض 3 فرشاة تصفيف الشعر ذاتية التنظيف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:20] [INFO   ] [import] [247/2978] ❌ عرض 2 فرشاة تصفيف الشعر ذاتية التنظيف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:21] [INFO   ] [import] [248/2978] ❌ عرض 4كريم مرمم للبشرة لازالة علامات تمدد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:22] [INFO   ] [import] [249/2978] ❌ عرض 3كريم مرمم للبشرة لازالة علامات تمدد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:24] [INFO   ] [import] [250/2978] ❌ عرض 2كريم مرمم للبشرة لازالة علامات تمدد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:25] [INFO   ] [import] [251/2978] ❌ "	سادة مقعد مكيف هواء السيارة مع تبريد ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:27] [INFO   ] [import] [252/2978] ❌ خيمة داخلية مثالية لأطفال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:28] [INFO   ] [import] [253/2978] ❌ جهاز تحديد المواقع الذكي الذكي Air Tag M | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:30] [INFO   ] [import] [254/2978] ❌ مجموعة أدوات تنظيف رادياتير السيارة من ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:31] [INFO   ] [import] [255/2978] ❌ عرض التوفير الذهبي (مكنسة روبوت ذكية + م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:33] [INFO   ] [import] [256/2978] ❌ وحدة إخماد تلقائي CHRMSHDG | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:35] [INFO   ] [import] [257/2978] ❌ "	أداة متعددة الاستخدامات لاسلكية" | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:36] [INFO   ] [import] [258/2978] ❌ تابلت Air Tap Max (8 inch) (ضمان عام ) ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:37] [INFO   ] [import] [259/2978] ❌ موقد سيراميك متعدد الوظائف بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:39] [INFO   ] [import] [260/2978] ❌ ليفة تقشير الظهر الأفريقية للاستحمام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:40] [INFO   ] [import] [261/2978] ❌ باور بنك 22.000 ميللي امبير | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:42] [INFO   ] [import] [262/2978] ❌ حبيبات مسلك البالوعات والمواسير وسريع إذ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:43] [INFO   ] [import] [263/2978] ❌ كشاف طاقة شمسية للشارع والأحواش مقاوم لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:45] [INFO   ] [import] [264/2978] ❌ جهاز مساج الركبة الديجيتال بالضغط والحرا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:46] [INFO   ] [import] [265/2978] ❌ جهاز إزالة الشعر بالليزر | للتخلص من عنا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:48] [INFO   ] [import] [266/2978] ❌ عرض قطعتين من مبرد و دفاية و مجفف 3 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:49] [INFO   ] [import] [267/2978] ❌ مبرد و دفاية و مجفف 3 في 1 بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:51] [INFO   ] [import] [268/2978] ❌ كرسي رحلات وتخييم حجم كبير قابل للطي مزو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:52] [INFO   ] [import] [269/2978] ❌ ثُنائي الطَّهي السُّعودي الفاخِر (موقد س | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:54] [INFO   ] [import] [270/2978] ❌ الباقة الثلاثية المتكاملة من دينكس بضمان | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:55] [INFO   ] [import] [271/2978] ❌ عرض التوفير (قلاية 12 لتر بضمان عامين مع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:57] [INFO   ] [import] [272/2978] ❌ جوال المملكة ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:39:59] [INFO   ] [import] [273/2978] ❌ موقد سيراميك ذكي متعدد الوظائف بضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:00] [INFO   ] [import] [274/2978] ❌ عرض الطهي الكهربائي (طباخ أرز كهربائي+مو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:02] [INFO   ] [import] [275/2978] ❌ مصيدة الحشرات الجدارية بالورق اللاصق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:03] [INFO   ] [import] [276/2978] ❌ مضخة مياه سطحية قوية لضخ المياه من رويال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:04] [INFO   ] [import] [277/2978] ❌ كرسي طعام للأطفال 3 في 1 قابل للتعديل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:06] [INFO   ] [import] [278/2978] ❌ كواية السفر و الطلعات القابلة للطي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:07] [INFO   ] [import] [279/2978] ❌ باكج 2 سلة تخزين ديكور بتصميم عصري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:09] [INFO   ] [import] [280/2978] ❌ حافظة خضار وفواكه | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:10] [INFO   ] [import] [281/2978] ❌ بيل شوت لتقشير وتنعيم البشرة – بخاخ النض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:12] [INFO   ] [import] [282/2978] ❌ شمعه ذكيه بريموت RGB | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:13] [INFO   ] [import] [283/2978] ❌ باجورة أرضية ذكية بريموت RGB | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:15] [INFO   ] [import] [284/2978] ❌ منظم اسلاك بدون تخريم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:16] [INFO   ] [import] [285/2978] ❌ مروحة الفيل لتبريد طعام الأطفال والشوربة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:18] [INFO   ] [import] [286/2978] ❌ حامل مغناطيسي يثبت على الحائط، متعدد الا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:19] [INFO   ] [import] [287/2978] ❌ باكدج 5 قطع (عجينة سد افراغات مضادة للما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:21] [INFO   ] [import] [288/2978] ❌ (عجينة لسد الفتحات ومنع تسريب المياه (إص | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:22] [INFO   ] [import] [289/2978] ❌ عرض 3 من فرشاة تمليس الشعر بالبخار بتصمي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:24] [INFO   ] [import] [290/2978] ❌ عرض المدلك الصغير الالي بالحرارة مع  دها | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:25] [INFO   ] [import] [291/2978] ❌ فرشاة الأسنان الكهربائية 360° , اهتزاز ت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:27] [INFO   ] [import] [292/2978] ❌ خزنة إلكترونية آمنة برمز رقمي لحفظ المقت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:28] [INFO   ] [import] [293/2978] ❌ شراب الراحه الطبيه لأسفل القدم (مقاس مرن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:30] [INFO   ] [import] [294/2978] ❌ مصفاه تجفيف وتصريف الأكواب والأطباق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:32] [INFO   ] [import] [295/2978] ❌ اتارى ميدالية ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:33] [INFO   ] [import] [296/2978] ❌ نظارة بكشاف ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:35] [INFO   ] [import] [297/2978] ❌ جهاز تنظيف بخار بالضغط العالي من دينكس ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:36] [INFO   ] [import] [298/2978] ❌ الفيل النافخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:37] [INFO   ] [import] [299/2978] ❌ كشاف (ruay)الشمسي منفصل قطعتين (لوح شمسي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:39] [INFO   ] [import] [300/2978] ❌ عرض فرشاة تصفيف الشعر الدوارة - ضمان ١٢  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:40] [INFO   ] [import] [301/2978] ❌ مثقاب تكسير وحفر كهربائي850  واط  – مع ط | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:42] [INFO   ] [import] [302/2978] ❌ مكيف صحراوي Ruay متنقل 5.5 لت بضمان عامي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:43] [INFO   ] [import] [303/2978] ❌ مصفاة وحامل أكياس بقايا الطعام لحوض المط | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:45] [INFO   ] [import] [304/2978] ❌ عرض 3 دهان الحنظل الأخضر لتخفيف آلالام ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:47] [INFO   ] [import] [305/2978] ❌ مبخرة الملابس الإلكترونية المحمولة - خفي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:48] [INFO   ] [import] [306/2978] ❌ انتركم بشاشة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:49] [INFO   ] [import] [307/2978] ❌ Indoor Home Smart Camera ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:51] [INFO   ] [import] [308/2978] ❌ عرض قطعتين (4  قطع عجلات دوارة لاصقة صغي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:52] [INFO   ] [import] [309/2978] ❌ مولد طاقة متنقل 27000 مللي أمبير | اشحن  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:54] [INFO   ] [import] [310/2978] ❌ قطاعة ومبشرة خضار وفواكه كهربائية لاسلكي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:55] [INFO   ] [import] [311/2978] ❌ حصيرة خبز سيليكون 2 في 1 مضاد للالتصاق و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:57] [INFO   ] [import] [312/2978] ❌ بخاخ الإنبات المكثف: الحل الجذري لإيقاف  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:40:58] [INFO   ] [import] [313/2978] ❌ سورد برو 3 في 1 مزيل الكلح والبقع وملمع  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:00] [INFO   ] [import] [314/2978] ❌ دريل كفرات BOSS 148 فولت بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:02] [INFO   ] [import] [315/2978] ❌ جهاز الطوارئ الشامل للسيارة 2 منفاخ طوار | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:03] [INFO   ] [import] [316/2978] ❌ مقوي إشارة خارق لجميع شبكات الجوال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:04] [INFO   ] [import] [317/2978] ❌ انتنا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:06] [INFO   ] [import] [318/2978] ❌ سيارة نفاثة مائية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:07] [INFO   ] [import] [319/2978] ❌ شمع تلميع وحماية للسيارة بطبقة لامعة – ي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:09] [INFO   ] [import] [320/2978] ❌ ماكينة صنع الأيس كريم الأحدث بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:10] [INFO   ] [import] [321/2978] ❌ عرض 3 قطع (غطاء حفظ الطعام المطاطي بالأل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:12] [INFO   ] [import] [322/2978] ❌ دولاب تخزين 10 أدوار سهل الفك والتركيب م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:13] [INFO   ] [import] [323/2978] ❌ جهاز قياس ضغط الدم للمعصم –مع خاصية التح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:15] [INFO   ] [import] [324/2978] ❌ المدلك بالحرارة لمعالجة تصلب وتشنج العضل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:16] [INFO   ] [import] [325/2978] ❌ كوايه بخار لا سلكية مع قاعدة 2200 واط بض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:18] [INFO   ] [import] [326/2978] ❌ تابلت 10 بوصة GT40 بكيبورد و ماوس بلوتوث | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:19] [INFO   ] [import] [327/2978] ❌ صابونة اليابانية| لمكافحة القشرة وتنظيف  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:21] [INFO   ] [import] [328/2978] ❌ سعة 6000 مللي أمبير Toby X6 جهاز تشغيل ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:22] [INFO   ] [import] [329/2978] ❌ باقة تلميع وحماية السيارة الاحترافية 22  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:24] [INFO   ] [import] [330/2978] ❌ الخلاط الالماني  والمطحنة +مفرمة لحوم  3 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:25] [INFO   ] [import] [331/2978] ❌ معجون تبييض الاسنان وإزالة البقع بالنياس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:27] [INFO   ] [import] [332/2978] ❌ عرض الثلاث قطع ( منظف الفوم الفورى للمكي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:28] [INFO   ] [import] [333/2978] ❌ عرض القطعتين ( منظف الفوم الفورى للمكيف  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:30] [INFO   ] [import] [334/2978] ❌ برادة طاولة بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:31] [INFO   ] [import] [335/2978] ❌ عرض 2كريم ريتينال بديل البوتوكس لشد البش | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:33] [INFO   ] [import] [336/2978] ❌ عرض 3كريم مرطب للوجه والعينين، غني بفيتا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:34] [INFO   ] [import] [337/2978] ❌ جهاز تشغيل بطارية السيارة (Jump Starter) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:36] [INFO   ] [import] [338/2978] ❌ ميزان القهوة المختصة الذكي لتقطير الإسبر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:37] [INFO   ] [import] [339/2978] ❌ كرسي كشتات ومخيمات قابل للطي مع حامل أكو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:39] [INFO   ] [import] [340/2978] ❌ شاشة عرض 120 بوصة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:40] [INFO   ] [import] [341/2978] ❌ عرض 5 قطع ( حامل مغناطيسي يثبت على الحائ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:42] [INFO   ] [import] [342/2978] ❌ رف زاوية متعدد الاستخدامات منظم للحمام و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:45] [INFO   ] [import] [344/2978] ❌ جهاز منشفه الفوط العملى | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:46] [INFO   ] [import] [345/2978] ❌ مكنسة لاسلكية محمولة لزوايا المنزل والمس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:55] [INFO   ] [import] [346/2978] ❌ زينة الحديقة الدوّارة بالطاقة الشمسية –  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:57] [INFO   ] [import] [347/2978] ❌ جهاز تشغيل بطارية السيارة المحمول (3 في  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:41:58] [INFO   ] [import] [343/2978] ❌ مروحة دينكس الكهربائية متعددة الاستخداما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:00] [INFO   ] [import] [348/2978] ❌ دولاب تخزين (الملابس - أدوات المطبخ - مس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:01] [INFO   ] [import] [349/2978] ❌ عرض 5 من شراب الراحه الطبيه لأسفل القدم  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:03] [INFO   ] [import] [350/2978] ❌ محطة طاقة بالطاقة الشمسية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:04] [INFO   ] [import] [351/2978] ❌ لوشن كولاجين ليفت 10X - لشد الترهلات وتر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:06] [INFO   ] [import] [352/2978] ❌ مشد ثيرما سكلبت 360° - لنحت وإذابة دهون  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:07] [INFO   ] [import] [353/2978] ❌ جهاز الساونا البخاري لعلاج جلد الوزة الم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:09] [INFO   ] [import] [354/2978] ❌ طقم أدوات متكامل 187 قطعة – شنطة عدة احت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:10] [INFO   ] [import] [355/2978] ❌ محطة شحن صغيرة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:12] [INFO   ] [import] [356/2978] ❌ ماكينة حلاقة للرجال عالية الجودة VG-951- | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:13] [INFO   ] [import] [357/2978] ❌ منظم زاوية  4 أرفف متعدد الاستخدام للحما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:15] [INFO   ] [import] [358/2978] ❌ عرض البيت الكامل والأمان: 11 في 1 جرس إن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:16] [INFO   ] [import] [359/2978] ❌ فرشاة حرارية لفرد و تجعيد الشعر شديد الت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:18] [INFO   ] [import] [360/2978] ❌ هاتف  U25 (ضمان عام ) ثنائي الشريحة ( لو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:19] [INFO   ] [import] [361/2978] ❌ حامل ومصفاة بقايا الطعام لحوض المطبخ الق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:21] [INFO   ] [import] [362/2978] ❌ عرض قطعتين من مبرد و دفاية و مجفف 3 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:22] [INFO   ] [import] [363/2978] ❌ درون X11 ميني – خفيف وسهل التحكم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:24] [INFO   ] [import] [364/2978] ❌ درون ميني بكاميرتين وحماية للمراوح – تصو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:25] [INFO   ] [import] [365/2978] ❌ درون V08P NEO ميني – بطاريتين وطيران ممت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:27] [INFO   ] [import] [366/2978] ❌ محول طاقة متنقل متعدد الوظائف للاستخدام  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:28] [INFO   ] [import] [367/2978] ❌ مناديل مطبخ قابلة لاعادة الاستخدام والغس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:30] [INFO   ] [import] [368/2978] ❌ أقراص جيكهو إيكو سيف لتنظيف الصدأ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:31] [INFO   ] [import] [369/2978] ❌ ارخص جوال بالمملكة ضمان عامين سعر جملة ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:33] [INFO   ] [import] [370/2978] ❌ مجموعة البر والطلعات ( طاولة مع 2 كرسي) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:34] [INFO   ] [import] [371/2978] ❌ طابعة محمولة للدراسة والعمل ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:36] [INFO   ] [import] [372/2978] ❌ باكدج النظافة المتكاملة 13 في 1 (مكنسة ش | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:37] [INFO   ] [import] [373/2978] ❌ مجموعة فينو للعناية بالشعر, لشعر صحي و ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:39] [INFO   ] [import] [374/2978] ❌ غطاء حفظ الطعام المطاطي بالألمنيوم – 50  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:40] [INFO   ] [import] [375/2978] ❌ باقة صيانة البيت الذكية (معجون إصلاح الأ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:42] [INFO   ] [import] [376/2978] ❌ سيروم زيت الشعر فينو بريميوم تاتش الخالي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:43] [INFO   ] [import] [377/2978] ❌ باقة التنظيم المتنقل(الدولاب البلاستيك ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:45] [INFO   ] [import] [378/2978] ❌ باقة ال 3 ف 1(موقد غاز بقوة 2000 واط محم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:46] [INFO   ] [import] [379/2978] ❌ عرض 3 من سيروم زيت الشعر فينو بريميوم تا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:48] [INFO   ] [import] [380/2978] ❌ عرض ميكروويف وقلاية وصانعة قهوة  + مجفف  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:49] [INFO   ] [import] [381/2978] ❌ باقة "البيت الذكي والمريح"(مكيف صحراوى ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:51] [INFO   ] [import] [382/2978] ❌ فرشاة تمليس الشعر بالبخار بتصميم مضاد لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:52] [INFO   ] [import] [383/2978] ❌ ديسبنسر الصابون والشامبو الجداري الثلاثي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:54] [INFO   ] [import] [384/2978] ❌ ملاقط إغلاق الأكياس مع فوهة سكب( 2 قطع ) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:55] [INFO   ] [import] [385/2978] ❌ سلة تخزين معدن مع مقبض خشبي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:57] [INFO   ] [import] [386/2978] ❌ عرض المطبخ (موقد سيراميك ذكي بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:42:58] [INFO   ] [import] [387/2978] ❌ عرض عودة المدارس ( ستاند ملابس زاوية الح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:00] [INFO   ] [import] [388/2978] ❌ حاجز سيليكون مرن مانع لطرطشة وتناثر المي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:01] [INFO   ] [import] [389/2978] ❌ جهاز الليزر المنزلي المبرد IPL (ومضات لا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:03] [INFO   ] [import] [390/2978] ❌ طقم أرورا 5 في 1 | كل أدوات تصفيف الشعر  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:04] [INFO   ] [import] [391/2978] ❌ جهاز بدّال رياضي مزدوج (للرجلين واليدين) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:06] [INFO   ] [import] [392/2978] ❌ منظم الأحذية الجداري الموفر للمساحة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:07] [INFO   ] [import] [393/2978] ❌ فرشاة تنظيف 2 في 1 بمقبض قابل للتمديد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:09] [INFO   ] [import] [394/2978] ❌ مرهم لإزالة التورم و علاج داء الفيل - 20 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:10] [INFO   ] [import] [395/2978] ❌ كشاف جداري بالطاقة الشمسية مع مستشعر حرك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:12] [INFO   ] [import] [396/2978] ❌ جهاز لحام وإغلاق الأكياس الحراري المحمول | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:13] [INFO   ] [import] [397/2978] ❌ جهاز إزالة الشعر بالليزر | للتخلص من عنا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:15] [INFO   ] [import] [398/2978] ❌ ماكنة اللحام المحمولة الكهربائية  بقوة 2 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:16] [INFO   ] [import] [399/2978] ❌ مصفف الشعر الدوار الأسرع لعمل كيرلي الصا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:18] [INFO   ] [import] [400/2978] ❌ "فوم ماكس - رغوة التنظيف السحرية بفرشاة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:19] [INFO   ] [import] [401/2978] ❌ مروحة صغيرة محمولة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:21] [INFO   ] [import] [402/2978] ❌ موقد سيراميك سيلفر كريست متعدد الوظائف ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:22] [INFO   ] [import] [403/2978] ❌ شبكة تظليل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:24] [INFO   ] [import] [404/2978] ❌ حوامل ومنظم أالاسلاك بملصق قوي للمكتب وا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:25] [INFO   ] [import] [405/2978] ❌ محطة الشحن للسيت اب 5 متر طول السيلك  ضم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:27] [INFO   ] [import] [406/2978] ❌ الأكياس الحراريه لتسوية الطعام (18 كيس ق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:28] [INFO   ] [import] [407/2978] ❌ جل تعطير وتنظيف المرحاض | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:30] [INFO   ] [import] [408/2978] ❌ منظم جداري لاصق متعدد الاستخدامات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:31] [INFO   ] [import] [409/2978] ❌ إيربودز ترند ضمان عامين + هدية سماعة ذكي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:33] [INFO   ] [import] [410/2978] ❌ كياس حفظ المجمدات ألمنيوم بسحاب( 24 كيس) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:34] [INFO   ] [import] [411/2978] ❌ كيس حراري حافظ للحرارة والبرودة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:36] [INFO   ] [import] [412/2978] ❌ حبيبات مسلك البالوعات والمواسير وسريع إذ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:37] [INFO   ] [import] [413/2978] ❌ جهاز تدليك الركبة العلاجي | لتخفيف ألم و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:39] [INFO   ] [import] [414/2978] ❌ حاجز مانع لطرطشة الزيت والدهون | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:40] [INFO   ] [import] [415/2978] ❌ مادة سيليكون عازلة مانعة للتسرب من ELITE | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:42] [INFO   ] [import] [416/2978] ❌ خلاط متعدد الاستخدام مع خاصية التسخين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:43] [INFO   ] [import] [417/2978] ❌ مفرمة اللحوم والخضار اليدوية الذكية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:45] [INFO   ] [import] [418/2978] ❌ معجون معالجة الثقوب وترميم الحوائط ومحي  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:46] [INFO   ] [import] [419/2978] ❌ بخاخ مزيل العفن والفطريات للجدران والأسق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:48] [INFO   ] [import] [420/2978] ❌ طقم غطاء سرير فندقي للاستخدام مره واحده | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:49] [INFO   ] [import] [421/2978] ❌ قواعد الغسالة المانعة للاهتزاز والانزلاق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:51] [INFO   ] [import] [422/2978] ❌ عرض 3 كريم عشبي للمنطقه الحساسة للحد من  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:52] [INFO   ] [import] [423/2978] ❌ جزازة عشب كهربائية دوارة عالية الأداء 18 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:54] [INFO   ] [import] [424/2978] ❌ مقلاة كهربائية وقلاية هوائية 2 في 1 متعد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:55] [INFO   ] [import] [425/2978] ❌ شطافة محمولة  قابلة للشحن عبر USB | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:57] [INFO   ] [import] [426/2978] ❌ طقم طاولة تخييم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:43:58] [INFO   ] [import] [427/2978] ❌ منفاخ نفاث | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:00] [INFO   ] [import] [428/2978] ❌ مروحة رقبة توربو محمولة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:01] [INFO   ] [import] [429/2978] ❌ سلة مهملات صغيرة ومخصصة للسيارة - محمولة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:03] [INFO   ] [import] [430/2978] ❌ كرسي هزاز كهربائي مزود بوسادة لتدليك الج | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:04] [INFO   ] [import] [431/2978] ❌ ولاعة غاز للتخييم – رفيقك المثالي للرحلا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:06] [INFO   ] [import] [432/2978] ❌ برادة طاولة بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:07] [INFO   ] [import] [433/2978] ❌ عرض 2 بخاخ TOSIER لتلميع وحماية طلاء الس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:09] [INFO   ] [import] [434/2978] ❌ هاتف  U25 (ضمان عام ) ثنائي الشريحة ( لو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:10] [INFO   ] [import] [435/2978] ❌ هاتف  U25 (ضمان عام ) ثنائي الشريحة ( لو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:12] [INFO   ] [import] [436/2978] ❌ طابعة الصور المحمولة ضمان عامين من دينكس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:13] [INFO   ] [import] [437/2978] ❌ حامل المصباح بمستشعر حركة تشغيل تلقائي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:15] [INFO   ] [import] [438/2978] ❌ حقيبة لاب توب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:16] [INFO   ] [import] [439/2978] ❌ طقم عدة وأدوات احترافي 245 قطعة مع شنطة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:18] [INFO   ] [import] [440/2978] ❌ خوذة لحام الكتروني | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:19] [INFO   ] [import] [441/2978] ❌ غطاء ومصد مقبض الباب السيليكوني الذكي مع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:21] [INFO   ] [import] [442/2978] ❌ مصفاة صحون استيل قابلة للتعديل والطي لتن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:22] [INFO   ] [import] [443/2978] ❌ قماش تنظيف الصحون بديل السلك 20 قطعة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:24] [INFO   ] [import] [444/2978] ❌ موقد سيراميك راف متعدد الوظائف بضمان 3 أ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:25] [INFO   ] [import] [445/2978] ❌ منشر غسيل 3 طبقات بعجلات قابل للطي من  ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:27] [INFO   ] [import] [446/2978] ❌ منفاخ لاسلكى وباور بانك وكشاف الجديد 3*1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:28] [INFO   ] [import] [447/2978] ❌ منظم الغسيل الجداري الذكي – متعدد الأدوا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:30] [INFO   ] [import] [448/2978] ❌ كاميرا الكمبيوتر والمراقبة  من شركة داهو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:31] [INFO   ] [import] [449/2978] ❌ فيشة حائط حديثة ضمان عامين من دينكس  سعر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:33] [INFO   ] [import] [450/2978] ❌ مصباح بببور بنك سعر جملة للكمية ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:34] [INFO   ] [import] [451/2978] ❌ اسبيكر بمبرد ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:36] [INFO   ] [import] [452/2978] ❌ ورق لاصق مقاوم للحرارة (4 متر) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:37] [INFO   ] [import] [453/2978] ❌ مصحح وضعية الظهر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:39] [INFO   ] [import] [454/2978] ❌ جهاز تقليل الشخير بتقنية EMS | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:40] [INFO   ] [import] [455/2978] ❌ شامبو آند هوني الياباني بالعسل | ترطيب ع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:42] [INFO   ] [import] [456/2978] ❌ ملمع وحامي السيارات GETSUN 2 في 1 – يعيد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:43] [INFO   ] [import] [457/2978] ❌ مدفع رش زراعي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:45] [INFO   ] [import] [458/2978] ❌ مجموعة أدوات فنية للأطفال مكونة من 208 ق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:46] [INFO   ] [import] [459/2978] ❌ جهاز قياس المسافات بالليزر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:48] [INFO   ] [import] [460/2978] ❌ عرض 4 مفتاح ربط حوض متعدد الوظائف 8 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:49] [INFO   ] [import] [461/2978] ❌ باقة المدارس (طاولة سرير محمولة مع طقم ت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:51] [INFO   ] [import] [462/2978] ❌ ممسحة كهربائية Denx لا سلكية بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:52] [INFO   ] [import] [463/2978] ❌ موقد غاز محمول مدمج قابل للطي للمخيمات و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:54] [INFO   ] [import] [464/2978] ❌ قبعة بالطاقة الشمسية ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:55] [INFO   ] [import] [465/2978] ❌ مجموعة الرحة وامان المنزل (أقراص طاردة ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:57] [INFO   ] [import] [466/2978] ❌ عرض 4 زيت الشعر 108 عشبة الهندي للتطويل  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:44:58] [INFO   ] [import] [467/2978] ❌ ماكينة إزالة الشعر النسائي, حلاقة ناعمة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:00] [INFO   ] [import] [468/2978] ❌ عرض 2 من ماكينة حلاقة عالية الجودة - ضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:01] [INFO   ] [import] [469/2978] ❌ ماكينة حلاقة عالية الجودة -ضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:03] [INFO   ] [import] [470/2978] ❌ طاولة متعددة الاستخدامات حديثة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:04] [INFO   ] [import] [471/2978] ❌ مشترك عالى الجودة 5 متر  ضمان عام 10 فيش | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:06] [INFO   ] [import] [472/2978] ❌ ترمس شاي وقهوة 1 لتر للرحلات والطلعات مع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:07] [INFO   ] [import] [473/2978] ❌ صانعة المشروبات الغازية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:09] [INFO   ] [import] [474/2978] ❌ 6 قطع من اقلام طلاء الاظافر جل 3 في 1  ي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:10] [INFO   ] [import] [475/2978] ❌ مجموعة العناية والسفر | غسالة محمولة 3 ف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:12] [INFO   ] [import] [476/2978] ❌ كاميرا جرس الباب ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:13] [INFO   ] [import] [477/2978] ❌ مقبض سقاطة (Ratchet) مقاس 1/4 بوصة ومجمو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:15] [INFO   ] [import] [478/2978] ❌ مفصلات أبواب ذاتية الإغلاق صامتة، قابلة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:16] [INFO   ] [import] [479/2978] ❌ أقراص طاردة للفئران صلبة بتركيبة نباتية، | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:18] [INFO   ] [import] [480/2978] ❌ كرة ضغط لاصقة مضيئة جديدة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:19] [INFO   ] [import] [481/2978] ❌ لعبة إطلاق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:21] [INFO   ] [import] [482/2978] ❌ سومي فن لعلاج الثعلبة | دهان محفز لنمو ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:22] [INFO   ] [import] [483/2978] ❌ عرض 3 بيل شوت لتقشير وتنعيم البشرة – بخا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:24] [INFO   ] [import] [484/2978] ❌ عرض 2 دهان سنام الجمل لتخفيف آلام المفاص | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:25] [INFO   ] [import] [485/2978] ❌ مضخة حليب ذكية محمولة تحاكي الرضاعة الطب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:27] [INFO   ] [import] [486/2978] ❌ عرض 4 بخاخ طلاء2 في 1 لإصلاح وحماية طلاء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:28] [INFO   ] [import] [487/2978] ❌ عرض 2 بخاخ طلاء2 في 1 لإصلاح وحماية طلاء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:30] [INFO   ] [import] [488/2978] ❌ رف على كيفك المتمدد (بدون تخريم) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:31] [INFO   ] [import] [489/2978] ❌ السفنجه الكوري للتنضيف - الحل الامثل سحر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:33] [INFO   ] [import] [490/2978] ❌ كتب التدريب السحرية للخط والكتابة القابل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:34] [INFO   ] [import] [491/2978] ❌ سبراي إزالة الشعر الفوري لبشرة فائقة الن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:36] [INFO   ] [import] [492/2978] ❌ منشر غسيل 3 طبقات بعجلات قابل للطي من  ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:37] [INFO   ] [import] [493/2978] ❌ مشط إزالة القمل الكهربائي+بخاخ علاج فعال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:39] [INFO   ] [import] [494/2978] ❌ راديو على شكل سيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:40] [INFO   ] [import] [495/2978] ❌ عرض 2 فرشاة تمليس الشعر بالبخار بتصميم م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:42] [INFO   ] [import] [496/2978] ❌ اضاءة النجوم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:43] [INFO   ] [import] [497/2978] ❌ عرض مشط القمل الاليكتروني مع شامبو السيل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:45] [INFO   ] [import] [498/2978] ❌ تابلت 12 بوصة MAXTAB 70 Pro (ضمان عام )  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:46] [INFO   ] [MainThread] Backup: before_disable_track_20261018_124546
+[2026-10-18 15:45:46] [INFO   ] [import] [499/2978] ❌ غسالة السفر المحمولة 3 في 1 (غسيل، شطف،  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:48] [INFO   ] [import] [500/2978] ❌ عرض 5 قطع غطاء حفظ الطعام المطاطي بالألم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:49] [INFO   ] [import] [501/2978] ❌ مضخة غسيل وفوم لاسلكية Dr. DeWalt الذكية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:50] [WARNING] [MainThread] ⏹️ طلب إيقاف...
+[2026-10-18 15:45:51] [INFO   ] [action-disable_track] [1/301] ✅ كشاف الطاقة الشمسية DLC | HTTP 200
+[2026-10-18 15:45:51] [INFO   ] [action-disable_track] 🏁 انتهى: ✅ 1 | ❌ 0 | ⚠️ 0
+[2026-10-18 15:45:52] [INFO   ] [import] [502/2978] ❌ عرض 5 قطع مصباح جداري ذكي قابل للشحن بدو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:54] [INFO   ] [import] [503/2978] ❌ بخاخ الضمادة السائلة للجروح والخدوش,حماي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:55] [INFO   ] [import] [504/2978] ❌ طقم سكاكين 6 قطع مع لوح تقطيع بحجمين (كب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:45:58] [INFO   ] [import] [506/2978] ❌ ماكينة إزالة شعر الأنف تصميم مقاوم للماء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:00] [INFO   ] [import] [507/2978] ❌ سيروم تحفيز نمو الشعر وتقليل التساقط بال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:08] [INFO   ] [import] [508/2978] ❌ لعبة حسية ناعمة ومرنة (Squishy) لتخفيف ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:10] [INFO   ] [import] [509/2978] ❌ عاكس هواء المكيف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:11] [INFO   ] [import] [505/2978] ❌ محدد الحواجب الكهربائي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:13] [INFO   ] [import] [510/2978] ❌ مجموعةالمشروب المثالي(كوب حافظ السوائل ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:14] [INFO   ] [import] [511/2978] ❌ موقد سيراميك راف متعدد الوظائف بضمان 3 أ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:16] [INFO   ] [import] [512/2978] ❌ جهاز التنفس المحمول | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:17] [INFO   ] [import] [513/2978] ❌ كوايه بخار Ruay لا سلكية مع قاعدة 2200 و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:19] [INFO   ] [import] [514/2978] ❌ كوايه بخار دينيكس لا سلكية مع قاعدة 2200 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:20] [INFO   ] [import] [515/2978] ❌ كريم لتهدئة الأكزيما والتهيج الجلدي | 20 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:22] [INFO   ] [import] [516/2978] ❌ موقد غاز سفري مزدوج للرحلات والتخييم عال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:23] [INFO   ] [import] [517/2978] ❌ شريط لاصق نانو شفاف مزدوج الوجهين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:25] [INFO   ] [import] [518/2978] ❌ مكنسة سيارة صغيرة محمولة باليد، لاسلكية  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:26] [INFO   ] [import] [519/2978] ❌ مصباح LED قابل لإعادة الشحن (6 أوضاع) يع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:28] [INFO   ] [import] [520/2978] ❌ جل تدليك مهدئ لتخفيف الآلام بتركيبة نبات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:29] [INFO   ] [import] [521/2978] ❌ جهاز تصحيح وضعية الرقبة وتقليل مظهر حدبة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:31] [INFO   ] [import] [522/2978] ❌ المشط الكهربائي لإزالة القمل والصيبان لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:32] [INFO   ] [import] [523/2978] ❌ كواية بخار ومنظف بخاري عمودي DLC محمول ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:34] [INFO   ] [import] [524/2978] ❌ طاولة قابلة طاولة قابلة للطي متعددة الاس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:35] [INFO   ] [import] [525/2978] ❌ طائرة الدرون A30 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:37] [INFO   ] [import] [526/2978] ❌ عرض 2 مظلة السيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:38] [INFO   ] [import] [527/2978] ❌ حامل ومنظم أواني المطبخ قابل للتعديل - 7 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:40] [INFO   ] [import] [528/2978] ❌ قطّاعة ومحضرة السلطة SHEIN الترندي بضمان | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:41] [INFO   ] [import] [529/2978] ❌ كريم شدّ تحت العين , بتركيبة سم النحل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:43] [INFO   ] [import] [530/2978] ❌ جهاز العلاج الضوئي للحبوب بتقنية الضوء ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:44] [INFO   ] [import] [531/2978] ❌ لصقات ازالة حب الشباب وإخفاء الندبات علي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:46] [INFO   ] [import] [532/2978] ❌ قفاز تأهيل اليد الروبوتي | لتحسين حركة ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:47] [INFO   ] [import] [533/2978] ❌ فرشاة تمليس الشعر بالبخار بتصميم مضاد لل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:49] [INFO   ] [import] [534/2978] ❌ جهاز قياس السكر الذكي بدقة عالية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:50] [INFO   ] [import] [535/2978] ❌ منفاخ هواء لاسلكي قوي 550 واط – 48 فولت، | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:52] [INFO   ] [import] [536/2978] ❌ مصباح جداري ذكي قابل للشحن بدون كهرباء | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:53] [INFO   ] [import] [537/2978] ❌ منفاخ هواء كهربائي لاسلكي 550 واط ببطاري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:55] [INFO   ] [import] [538/2978] ❌ طقم حقيبة ظهر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:56] [INFO   ] [import] [539/2978] ❌ ورق لاصق مقاوم للحرارة(3 متر) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:58] [INFO   ] [import] [540/2978] ❌ جهاز إزالة جيروتصبغات الأسنان المنزلي با | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:46:59] [INFO   ] [import] [541/2978] ❌ زجاجة توزيع زيت الشعر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:01] [INFO   ] [import] [542/2978] ❌ مروحة كشتات شحن بالطاقة الشمسية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:02] [INFO   ] [import] [543/2978] ❌ مصفاة ستانلس ستيل شبكية قابلة للتعديل وا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:04] [INFO   ] [import] [544/2978] ❌ فلتر مياه للحنفية ضد الشوائب والبكتيريا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:05] [INFO   ] [import] [545/2978] ❌ بخاخ علاج الشخير وتحسين التنفس أثناء الن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:07] [INFO   ] [import] [546/2978] ❌ كرسى استرخاء قابل للنفخ( للسفر والتخيم ) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:08] [INFO   ] [import] [547/2978] ❌ دعامة الركبة الذكية Kuangmi® | دعم وثبات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:10] [INFO   ] [import] [548/2978] ❌ حامل صابون متعدد الوظائف مع رولات لتوليد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:11] [INFO   ] [import] [549/2978] ❌ ممسحة ورق إزالة الغبار الكهرومغناطيسي( 2 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:13] [INFO   ] [import] [550/2978] ❌ معالج نظام الوقود من ليكوي مولي، 300 مل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:14] [INFO   ] [import] [551/2978] ❌ شامبو  عالي التركيز (بصيغة الكريستال) لغ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:16] [INFO   ] [import] [552/2978] ❌ عرض 2 من وسادة للرقبة قابلة للنفخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:17] [INFO   ] [import] [553/2978] ❌ جهاز العجن العميق لتخفيف توتر العضلات با | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:19] [INFO   ] [import] [554/2978] ❌ عرض 2 من مقشر القدم الحديث القابل لاعادة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:20] [INFO   ] [import] [555/2978] ❌ مقشر القدم الحديث القابل لاعادة الشحن RU | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:22] [INFO   ] [import] [556/2978] ❌ مظلة السيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:23] [INFO   ] [import] [557/2978] ❌ لمبة مقاومة للكسر بالشحن | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:25] [INFO   ] [import] [558/2978] ❌ أكياس حفظ الطعام المرنة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:26] [INFO   ] [import] [559/2978] ❌ دهان سنام الجمل لتخفيف آلام المفاصل وتيب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:28] [INFO   ] [import] [560/2978] ❌ موزع هواء المكيف (السبليت) القابل للتعدي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:29] [INFO   ] [import] [561/2978] ❌ دولاب تخزين (الملابس - أدوات المطبخ - مس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:31] [INFO   ] [import] [562/2978] ❌ جهاز ذكي لقياس نبضك وتشبع الأكسجين بدقة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:32] [INFO   ] [import] [563/2978] ❌ غلاية سفر ذكية صغيرة متعددة الوظائف بضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:34] [INFO   ] [import] [564/2978] ❌ شوت شباب البشرة الكوري | ريتينول 0.1% | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:35] [INFO   ] [import] [565/2978] ❌ باقة الروتين الليلي لتعزيز شباب البشرة ( | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:37] [INFO   ] [import] [566/2978] ❌ 4  قطع عجلات دوارة لاصقة صغيرة بزاوية 36 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:38] [INFO   ] [import] [567/2978] ❌ باقة التمارين وميزان التحليل الذكي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:40] [INFO   ] [import] [568/2978] ❌ 4 قطع منظم الأحذية المزدوج (رتب أحذيتك ف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:41] [INFO   ] [import] [569/2978] ❌ عرض 2 من كريم مرطب للوجه والعينين، غني ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:43] [INFO   ] [import] [570/2978] ❌ حقيبة سرير أطفال محمول لحديثي الولادة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:44] [INFO   ] [import] [571/2978] ❌ أداة تنظيف الجدران والرخام اليدوية بزر ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:46] [INFO   ] [import] [572/2978] ❌ رول مناشف مطبخ غير منسوجة قابلة للغسيل و | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:47] [INFO   ] [import] [573/2978] ❌ مطحنة بن وتوابل ومكسرات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:49] [INFO   ] [import] [574/2978] ❌ عرض 3 الكريم الأفغاني لتطويل الشعر - 150 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:50] [INFO   ] [import] [575/2978] ❌ غلاية كهربائية سوداء بسعة 2.0 لتر وقدرة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:52] [INFO   ] [import] [576/2978] ❌ فوط المطبخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:53] [INFO   ] [import] [577/2978] ❌ غراء تثبيت الالواح الديكور(بديل الشريط ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:55] [INFO   ] [import] [578/2978] ❌ غطاء حفظ الطعام السليكون (6 قطع) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:56] [INFO   ] [import] [579/2978] ❌ علبة فوط مايكروفايبر قابلة للسحب والتكرا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:58] [INFO   ] [import] [580/2978] ❌ جهاز تدليك الرقبة بالحرارة والنبضات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:47:59] [INFO   ] [import] [581/2978] ❌ مكيف مكتبي بالرذاذ(سهل التنقل يعمل ب الش | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:01] [INFO   ] [import] [582/2978] ❌ صينية مسند الكنبة متعددة الوظائف (للمذاك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:02] [INFO   ] [import] [583/2978] ❌ جيركن ماء مرن وقابل للطي ذكي مع محبس ميا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:04] [INFO   ] [import] [584/2978] ❌ منظف اذن الاطفال بلطف مع 3 رؤوس سيليكون | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:05] [INFO   ] [import] [585/2978] ❌ لانش بوكس كهربائي للتسخين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:07] [INFO   ] [import] [586/2978] ❌ مكيف هواء DLC بضمان عامين بدون صوت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:08] [INFO   ] [import] [587/2978] ❌ عرض 2 مفتاح ربط حوض متعدد الوظائف 8 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:10] [INFO   ] [import] [588/2978] ❌ • مؤشر مستوى الغاز الذكى | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:11] [INFO   ] [import] [589/2978] ❌ كوب حافظ السوائل الحارة والباردة طوال ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:13] [INFO   ] [import] [590/2978] ❌ عرض 2 الكريم الأفغاني لتطويل الشعر - 150 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:14] [INFO   ] [import] [591/2978] ❌ درج ثلاجة معلق بالكبس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:16] [INFO   ] [import] [592/2978] ❌ هاتف  17 Pro max لون برتقالي (ضمان عام ) | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:17] [INFO   ] [import] [593/2978] ❌ جهاز تمرين الساقين الكهربائي – جهاز تمري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:19] [INFO   ] [import] [594/2978] ❌ فواحة ومنقي جو ومعطر كهربائي عملاق بسعة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:20] [INFO   ] [import] [595/2978] ❌ لعبة كرة السلة للتسديد والتسجيل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:22] [INFO   ] [import] [596/2978] ❌ مكنسة روبوت ذكية للكنس والمسح 2 في 1 (بد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:24] [INFO   ] [import] [597/2978] ❌ طقم مربي المواشي الاحترافي – قص الشعر وا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:25] [INFO   ] [import] [598/2978] ❌ عرض قطعتين منظم تخزين الملابس والسفر – ت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:26] [INFO   ] [import] [599/2978] ❌ مسدس الماء العكسي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:28] [INFO   ] [import] [600/2978] ❌ لعبة حمام بطة  بعجلة مياه دوارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:29] [INFO   ] [MainThread] Backup: before_disable_track_20261018_124829
+[2026-10-18 15:48:29] [INFO   ] [import] [601/2978] ❌ مجموعة ألعاب تشنغجي 3 في 1 لرمي الأهداف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:31] [INFO   ] [import] [602/2978] ❌ DLC  مساج آلام القدمين بالحرارة | لتخفيف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:32] [INFO   ] [import] [603/2978] ❌ قهوة بلوم اليومية–  بالكولاجين ومضادات ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:34] [INFO   ] [action-disable_track] [1/301] ✅ كشاف الطاقة الشمسية DLC | HTTP 200
+[2026-10-18 15:48:35] [INFO   ] [import] [604/2978] ❌ أكمام الوقاية من الحرارة عالية الجودة- ق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:37] [INFO   ] [import] [605/2978] ❌ طِلاء – بخاخ حماية ولمعان السيارة | 500  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:38] [INFO   ] [import] [606/2978] ❌ سجادة الرحلات والكشتات القابلة للطي مع م | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:40] [INFO   ] [action-disable_track] [2/301] ✅ • ممسحة كهربائية لا سلكية | HTTP 200
+[2026-10-18 15:48:41] [INFO   ] [import] [607/2978] ❌ علاقة ملابس سحرية موفرة للمساحة بـ 9 فتح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:43] [INFO   ] [import] [608/2978] ❌ طاولة متحركة متعددة الاستخدامات بارتفاع  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:44] [INFO   ] [import] [609/2978] ❌ منقذ الطريق – كمبروسر هواء + طقم إصلاح ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:47] [INFO   ] [action-disable_track] [3/301] ✅ • 2 اسوره ذكية من صن اند مون الاصلية | HTTP 200
+[2026-10-18 15:48:47] [INFO   ] [import] [610/2978] ❌ وسادة النوم العميق لدعم فقرات الظهر وراح | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:49] [INFO   ] [import] [611/2978] ❌ مروحة السفر قابلة للتعديل بجهاز تحكم عن  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:50] [INFO   ] [import] [612/2978] ❌ مروحة التنقلات والسفر بمشبك مزدوج للتثبي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:53] [INFO   ] [action-disable_track] [4/301] ✅ • ساعة Aolon GTR Mini | HTTP 200
+[2026-10-18 15:48:53] [INFO   ] [import] [613/2978] ❌ واقي طرطشة الزيت للمقالي (شبكة استانلس س | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:55] [INFO   ] [import] [614/2978] ❌ أوراق زبدة دائرية للقلاية الهوائية والفر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:57] [INFO   ] [import] [615/2978] ❌ دعامة ظهر ذكية للرجال والنساء لتصحيح وضع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:48:58] [INFO   ] [action-disable_track] [5/301] ✅ بطارية بشاحن AAA | HTTP 200
+[2026-10-18 15:49:00] [INFO   ] [import] [616/2978] ❌ عرض 3 جهاز تدليك الجسم الحديث مزود ب 6 ر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:01] [INFO   ] [import] [617/2978] ❌ عرض 2 جهاز تدليك الجسم الحديث مزود ب 6 ر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:02] [INFO   ] [import] [618/2978] ❌ ثلاجة سيارة للتبريد والتدفئة سعة 20 لترً | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:04] [INFO   ] [action-disable_track] [6/301] ✅ • قطاعة المندولين الذكية | HTTP 200
+[2026-10-18 15:49:05] [INFO   ] [import] [619/2978] ❌ غالق الأبواب والثلاجات السحري (بدون دريل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:07] [INFO   ] [import] [620/2978] ❌ فرشاة تنظيف الأرضيات والجدران 2 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:08] [INFO   ] [import] [621/2978] ❌ غطاء حفظ الطعام المطاطي بالألمنيوم – 36  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:11] [INFO   ] [action-disable_track] [7/301] ✅ • جهاز تمارين توسيع الصدر والكتف | HTTP 200
+[2026-10-18 15:49:11] [INFO   ] [import] [622/2978] ❌ ثلاثة حبات من مزيل الصدأ الفوري 450 مل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:13] [INFO   ] [import] [623/2978] ❌ مجفف ملابس وكواية محمول قابل للطي مع موز | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:14] [INFO   ] [import] [624/2978] ❌ مزيل الكلح والخدوش وملمع للسيارة shine a | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:16] [INFO   ] [action-disable_track] [8/301] ✅ مكبر صوت القرآن الكريم | HTTP 200
+[2026-10-18 15:49:17] [INFO   ] [import] [625/2978] ❌ فرشاة فرد وتمويج الشعر الحرارية الفعالة+ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:19] [INFO   ] [import] [626/2978] ❌ طاولة عناية شامله للاطفال ف المنزل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:20] [INFO   ] [import] [627/2978] ❌ مروحة مكتب وسفر محمولة تعمل بالشحن (5 سر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:22] [INFO   ] [action-disable_track] [9/301] ✅ غسالة ملابس محمولة + منظم التوابل الدوار | HTTP 200
+[2026-10-18 15:49:23] [INFO   ] [import] [628/2978] ❌ منشفة سفر سحرية مضغوطة قابلة للتمدد عند  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:25] [INFO   ] [import] [629/2978] ❌ (باندل راحة ست البيت (مبرد هواء + قطاعة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:26] [INFO   ] [import] [630/2978] ❌ باندل اللياقة المنزلية المتكامل – جهاز ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:28] [INFO   ] [action-disable_track] [10/301] ✅ • ماكينة حلاقة و تنعيم KM-2024 | HTTP 200
+[2026-10-18 15:49:29] [INFO   ] [import] [631/2978] ❌ طوارئ السيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:31] [INFO   ] [import] [632/2978] ❌ عرض السيارات المتكامل 2 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:32] [INFO   ] [import] [633/2978] ❌ وعاء طهي كهربائي2 في 1 من دينيكس خفيف ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:35] [INFO   ] [action-disable_track] [11/301] ✅ عرض تنظيف السيارة المتكامل 4 في 1 ( ملمع | HTTP 200
+[2026-10-18 15:49:35] [INFO   ] [import] [634/2978] ❌ وصلة الصنبور الذكيه (وصلتك لكل زاوية.. ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:37] [INFO   ] [import] [635/2978] ❌ محضر الطعام راف 3 في 1 العملي 600 واط (س | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:38] [INFO   ] [import] [636/2978] ❌ مروحة تجديد الهواء بالطاقة الشمسية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:40] [INFO   ] [action-disable_track] [12/301] ✅ جهاز تسلق عمودي قابل للطي | HTTP 200
+[2026-10-18 15:49:41] [INFO   ] [import] [637/2978] ❌ داش كام 4 عدسات مع هدية مكنسة كهربائية ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:43] [INFO   ] [import] [638/2978] ❌ مبرد الهواء المتنقل الصغير 3 في 1 (تبريد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:44] [INFO   ] [import] [639/2978] ❌ DLC جهاز مساج القدم مع ضمان لمدة عامين+  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:46] [INFO   ] [action-disable_track] [13/301] ✅ • اباجورة رمضان التريند | HTTP 200
+[2026-10-18 15:49:47] [INFO   ] [import] [640/2978] ❌ عرض قطعتين مبرد ودفاية مزود بتقنية الرذا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:49] [INFO   ] [import] [641/2978] ❌ صندوق هدايا minor | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:50] [INFO   ] [import] [642/2978] ❌ مبرد ودفاية مزود بتقنية الرذاذ+هدية (منظ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:52] [INFO   ] [action-disable_track] [14/301] ✅ عرض  قلم + زيت اللحية | HTTP 200
+[2026-10-18 15:49:54] [INFO   ] [import] [643/2978] ❌ عرض 3 بخاخ عشبي للحفاظ علي صحة الرئة - 3 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:55] [INFO   ] [import] [644/2978] ❌ عرض 2 بخاخ عشبي للحفاظ علي صحة الرئة - 3 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:57] [INFO   ] [import] [645/2978] ❌ عرض 2 دعامة الركبة الحديثة للقضاء على ال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:49:59] [INFO   ] [action-disable_track] [15/301] ✅ مجموعة اكسسورات الجوال 9 في 1 | HTTP 200
+[2026-10-18 15:49:59] [INFO   ] [import] [646/2978] ❌ ستاند البلوجرز المزدوج للملابس والأحذية  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:01] [INFO   ] [import] [647/2978] ❌ طقم الحماية الشاملة: غطاء أكسفورد + واقي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:02] [INFO   ] [import] [648/2978] ❌ مبرد ودفاية مزود بتقنية الرذاذ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:04] [INFO   ] [action-disable_track] [16/301] ✅ • غلاية شاي طابقين | HTTP 200
+[2026-10-18 15:50:05] [INFO   ] [import] [649/2978] ❌ بخاخ لفرد الملابس بديل الكواية IRON MU | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:07] [INFO   ] [import] [650/2978] ❌ مصباح القرآن الكريم المضيء على شكل هلال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:08] [INFO   ] [import] [651/2978] ❌ سدادة الأحواض المتطورة القابلة للضغط (ما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:10] [INFO   ] [action-disable_track] [17/301] ✅ ابجورة مضيئة رمضانيه على شكل كاسة + ستار | HTTP 200
+[2026-10-18 15:50:11] [INFO   ] [import] [652/2978] ❌ مروحة سقف بإضاءات متعددة وريموت كنترول ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:13] [INFO   ] [import] [653/2978] ❌ كواية بخار ومنظف بخاري  عمودي محمول للسف | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:14] [INFO   ] [import] [654/2978] ❌ كوايه بخار يدوية محمولة للملابس سهلة الت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:16] [INFO   ] [action-disable_track] [18/301] ✅ باور بنك ميني 2 في 1 | HTTP 200
+[2026-10-18 15:50:17] [INFO   ] [import] [655/2978] ❌ جهاز التمارين المنزلي الشامل – جسم رياضي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:19] [INFO   ] [import] [656/2978] ❌ عرض 4 من بخاخ أنف عضوي بالأعشاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:20] [INFO   ] [import] [657/2978] ❌ عرض 3 من بخاخ أنف عضوي بالأعشاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:22] [INFO   ] [action-disable_track] [19/301] ✅ منشار الخشب الحديث يعمل بالبطارية | HTTP 200
+[2026-10-18 15:50:23] [INFO   ] [import] [658/2978] ❌ عرض 2 من بخاخ أنف عضوي بالأعشاب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:25] [INFO   ] [import] [659/2978] ❌ منفاخ هواء كهربائي + مضخة فوم 400W | بطا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:26] [INFO   ] [import] [660/2978] ❌ عرض 2 من فرشاة الشعر الحلقية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:28] [INFO   ] [action-disable_track] [20/301] ✅ • ثلاجة سيارة 16 لتر قوية | HTTP 200
+[2026-10-18 15:50:29] [INFO   ] [import] [661/2978] ❌ تابلت كبير 11 بوصة Oteeto S12 ( ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:31] [INFO   ] [import] [662/2978] ❌ منشر وعلاقة ملابس عمودي بعدد 12 علاقه  ق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:32] [INFO   ] [import] [663/2978] ❌ واقي شمس لعجلة قيادة السيارة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:34] [INFO   ] [action-disable_track] [21/301] ✅ •  إضاءة رمضان السحرية مع شاحن لاسلكي | HTTP 200
+[2026-10-18 15:50:35] [INFO   ] [import] [664/2978] ❌ طقم سكاكين جرانيت مكون من 5 قطع ومبشرة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:37] [INFO   ] [import] [665/2978] ❌ وسادة تدليك الرقبة 3 في 1 مع خاصية التسخ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:38] [INFO   ] [import] [666/2978] ❌ رف تخزين متعدد الوظائف للملابس والأحذية  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:40] [INFO   ] [action-disable_track] [22/301] ✅ تابلت a13 + كيبورد بلوتوث | HTTP 200
+[2026-10-18 15:50:41] [INFO   ] [import] [667/2978] ❌ باقة العناية الكاملة بالسيارة من DENX خر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:43] [INFO   ] [import] [668/2978] ❌ عرض بخاخ عشبي لتنظيف الرئة - 30 مل + بخا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:44] [INFO   ] [import] [669/2978] ❌ لانش بوكس المدارس الحراري (3 قطع ستانلس  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:46] [INFO   ] [action-disable_track] [23/301] ✅ عرض مسدس مائي + مسدس الفقاعات الترفيهي | HTTP 200
+[2026-10-18 15:50:47] [INFO   ] [import] [670/2978] ❌ لعبة بيانو إيقاعية تعمل بالحث الحراري | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:49] [INFO   ] [import] [671/2978] ❌ مضخة غسيل وفوم لاسلكية Dr. DeWalt الذكية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:50] [INFO   ] [import] [672/2978] ❌ منظم جداري شفاف فاخر 3 في 1 – للمطبخ وال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:52] [INFO   ] [action-disable_track] [24/301] ✅ تابلت 07  بكيبورد وماوس بلوتوث + مجموعة  | HTTP 200
+[2026-10-18 15:50:53] [INFO   ] [import] [673/2978] ❌ عرض 3 من غسول الرماد البركاني لتفتيح و ت | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:55] [INFO   ] [import] [674/2978] ❌ مقشر القدم الحديث القابل لاعادة الشحن مع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:56] [INFO   ] [import] [675/2978] ❌ مفتاح ربط حوض متعدد الوظائف 8 في 1 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:50:58] [INFO   ] [action-disable_track] [25/301] ✅ تابلت Tap 17 بكيبورد و ماوس بلوتوث (ضمان | HTTP 200
+[2026-10-18 15:50:59] [INFO   ] [import] [676/2978] ❌ العرض المتكامل لتمارين صحية و دعم مثالي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:01] [INFO   ] [import] [677/2978] ❌ مكيف صحراوي متنقل DLC سعة 6 لتر بضمان عا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:02] [INFO   ] [import] [678/2978] ❌ عرض 2 من مشد الركبة والساق اليومي, للكبا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:04] [INFO   ] [action-disable_track] [26/301] ✅ عرض 2 بلاور شفط و طرد يعمل بالبطارية | HTTP 200
+[2026-10-18 15:51:05] [INFO   ] [import] [679/2978] ❌ غطاء حفظ الطعام المطاطي بالألمنيوم – 40  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:07] [INFO   ] [import] [680/2978] ❌ ماكينة تسوية وتشطيب يدوية كهربائية للأسم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:08] [INFO   ] [import] [681/2978] ❌ نظارة ذكية + ساعة رياصية هدية محانية ضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:10] [INFO   ] [action-disable_track] [27/301] ✅ • صانعة اللقيمات بضمان عامين + عجان DLC  | HTTP 200
+[2026-10-18 15:51:11] [INFO   ] [import] [682/2978] ❌ عرض جهاز معقم للهاية الأطفال قابل لإعادة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:13] [INFO   ] [import] [683/2978] ❌ مضخة مكبس الهواء اليدوية لتسليك انسداد ا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:14] [INFO   ] [import] [684/2978] ❌ عرض 2 من ماكينة حلاقة عالية الجودة - ضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:16] [INFO   ] [action-disable_track] [28/301] ✅ لعبة العروسة الطائرة | HTTP 200
+[2026-10-18 15:51:17] [INFO   ] [import] [685/2978] ❌ قنابل استحمام للأطفال مع ألعاب بالداخل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:19] [INFO   ] [import] [686/2978] ❌ مروحة سقف ولمبة متعددة الوظائف مع ريموت  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:20] [INFO   ] [import] [687/2978] ❌ عرض 2 South Moon القطرة الطبية لتخفيف ذب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:22] [INFO   ] [action-disable_track] [29/301] ✅ سماعة و شاحن لاسلكي مزود ب ليد | HTTP 200
+[2026-10-18 15:51:23] [INFO   ] [import] [688/2978] ❌ عرض 3South Moon القطرة الطبية لتخفيف ذبذ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:25] [INFO   ] [import] [689/2978] ❌ كوب حافظ للحرارة سعة 2L من الستانلس ستيل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:26] [INFO   ] [import] [690/2978] ❌ روبوت ذكاء اصطناعي قابل للبرمجة مع تحكم  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:28] [INFO   ] [action-disable_track] [30/301] ✅ نظارة سمارت | HTTP 200
+[2026-10-18 15:51:30] [INFO   ] [import] [691/2978] ❌ سوار ساعة ذكى قابل للتمدد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:31] [INFO   ] [import] [692/2978] ❌ حامل هاتف قابل للطي X BLS 070، مصنوع من  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:32] [INFO   ] [import] [693/2978] ❌ حامل أكواب للسيارة، منظم مقعد أمامي تلقا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:34] [INFO   ] [action-disable_track] [31/301] ✅ •   عصا التيكتوك المشهورة | HTTP 200
+[2026-10-18 15:51:35] [INFO   ] [import] [694/2978] ❌ العاب كرة قدم داخلية | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:37] [INFO   ] [import] [695/2978] ❌ زجاجة حرارية للسفر في الهواء الطلق تحافظ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:38] [INFO   ] [import] [696/2978] ❌ بخاخ """" (NORA) لإزالة الشحوم عن المحرك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:40] [INFO   ] [action-disable_track] [32/301] ✅ جهاز الوسائط المتعددة | HTTP 200
+[2026-10-18 15:51:41] [INFO   ] [import] [697/2978] ❌ عرض جهاز تنظيف البخار بالضغط العالى بضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:43] [INFO   ] [import] [698/2978] ❌ عرض جهاز تنظيف البخار بالضغط العالى بضما | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:44] [INFO   ] [import] [699/2978] ❌ بخاخ طلاء2 في 1 لإصلاح وحماية طلاء السيا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:46] [INFO   ] [action-disable_track] [33/301] ✅ • محول الشاشة العادية الى شاشة سمارت + 3 | HTTP 200
+[2026-10-18 15:51:47] [INFO   ] [import] [700/2978] ❌ دعامة الركبة الحديثة للقضاء على الخشونة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:49] [INFO   ] [import] [701/2978] ❌ عرض 3 من زيت الشعر الهندي 108 عشبة مع زي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:50] [INFO   ] [import] [702/2978] ❌ منبه ببور بنك ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:52] [INFO   ] [action-disable_track] [34/301] ✅ • مكيف مقعد السيارة | HTTP 200
+[2026-10-18 15:51:53] [INFO   ] [import] [703/2978] ❌ طاولة متعددة الاستخدامات حديثة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:55] [INFO   ] [import] [704/2978] ❌ أرجوحة خارجية مزودة بمظلة شمسية وشبكة مق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:56] [INFO   ] [import] [705/2978] ❌ مجموعة من 6 قطعة لتصريف الأرضية ضد الانس | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:51:58] [INFO   ] [action-disable_track] [35/301] ✅ سماعة الأذن اللاسلكية AirDots2 | HTTP 200
+[2026-10-18 15:51:59] [INFO   ] [import] [706/2978] ❌ عرض الـ 20 قطعة: شريط الإصلاح السحري لشب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:01] [INFO   ] [import] [707/2978] ❌ عرض التوفير: مقشرة الخضروات والفواكه الك | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:02] [INFO   ] [import] [708/2978] ❌ كواية سوكاني اللاسلكية المحمولة - رفيقة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:04] [INFO   ] [action-disable_track] [36/301] ✅ • شاشة سمارت للسيارة/damage | HTTP 200
+[2026-10-18 15:52:05] [INFO   ] [import] [709/2978] ❌ تابلت كبير 11 بوصة Oteeto S12 ( ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:07] [INFO   ] [import] [710/2978] ❌ جهاز ألعاب محمول ( M28 ) ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:08] [INFO   ] [import] [711/2978] ❌ محول كهرباء السيارة DENX 300 وات + حامل  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:10] [INFO   ] [action-disable_track] [37/301] ✅ منبة الأذكار وشاحن للسيارة | HTTP 200
+[2026-10-18 15:52:11] [INFO   ] [import] [712/2978] ❌ سرير ومرتبة اوتوماتيكي قابل للنفخ هوائي  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:13] [INFO   ] [import] [713/2978] ❌ جهاز تنظيف البخار بالضغط العالى بضمان عا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:14] [INFO   ] [import] [714/2978] ❌ منفاخ هواء كهربائي لاسلكي  48  فولت بطار | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:16] [INFO   ] [action-disable_track] [38/301] ✅ جهاز تمارين الجسم المتكامل المنزلي | HTTP 200
+[2026-10-18 15:52:17] [INFO   ] [import] [715/2978] ❌ مضخة غسيل وفوم لاسلكية الذكية – بقوة 48  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:19] [INFO   ] [import] [716/2978] ❌ • كرسي و سرير الحديقة المريح قابل للطى | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:20] [INFO   ] [import] [717/2978] ❌ طائرة درون للتصوير الجوي بضمان سنة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:22] [INFO   ] [action-disable_track] [39/301] ✅ محول من ولاعة السيارة لفيشة | HTTP 200
+[2026-10-18 15:52:23] [INFO   ] [import] [718/2978] ❌ مادة لاصقة سيليكونية هيكلية مانعة للتسرب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:25] [INFO   ] [import] [719/2978] ❌ علاقة جدارية بدون تخريم للمطبخ والحمام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:26] [INFO   ] [import] [720/2978] ❌ تليفون ارضى بانتنا الحديث ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:28] [INFO   ] [action-disable_track] [40/301] ✅ السبورة المضيئة التعليمية للأطفال | HTTP 200
+[2026-10-18 15:52:29] [INFO   ] [import] [721/2978] ❌ جهاز ذكر القرآن الكريم 18 قراءة مع 16 لغ | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:31] [INFO   ] [import] [722/2978] ❌ جهاز العاب + يوتيوب ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:32] [INFO   ] [import] [723/2978] ❌ مبرد هواء وبور بنك محمول ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:35] [INFO   ] [action-disable_track] [41/301] ✅ لعبة الدراجة الثلاثية الراقصة | HTTP 200
+[2026-10-18 15:52:35] [INFO   ] [import] [724/2978] ❌ مروحة رذاذ ماء منزلية Ruay بضمان عامين | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:37] [INFO   ] [import] [725/2978] ❌ عرض 3 قهوة مضادة للأكسدة-لاكثر خفة وانتع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:38] [INFO   ] [import] [726/2978] ❌ • لمامة ومكنسة لاسلكية للمنزل و السيارة  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:40] [INFO   ] [action-disable_track] [42/301] ✅ • كرات كتل اللعب مجموعة 42 قطعة للأطفال | HTTP 200
+[2026-10-18 15:52:41] [INFO   ] [import] [727/2978] ❌ مروحة و أضاءة الحديثة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:43] [INFO   ] [import] [728/2978] ❌ منظف البخار بـ 10 قطع متعدد الاستخدامات  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:44] [INFO   ] [import] [729/2978] ❌ شريط لاصق ذو وجهين قوي جداً مدعم بشبكة ل | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:47] [INFO   ] [action-disable_track] [43/301] ✅ • شواية قابلة للطي للتخييم | HTTP 200
+[2026-10-18 15:52:47] [INFO   ] [import] [730/2978] ❌ موقد سيراميك ذكي متعدد الوظائف بضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:49] [INFO   ] [import] [731/2978] ❌ بخاخ نانو لحماية وتلميع طلاء السيارة Nan | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:50] [INFO   ] [import] [732/2978] ❌ كاميرا سيارة أمامية 5 قنوات بزاوية 360 د | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:52] [INFO   ] [action-disable_track] [44/301] ✅ • تابلت ايرتاب A09 بذاكرة تيرا - ضمان ٦  | HTTP 200
+[2026-10-18 15:52:53] [INFO   ] [import] [733/2978] ❌ كاميرا الربط على الجوال لتصوير المياة ضم | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:55] [INFO   ] [import] [734/2978] ❌ انتنا واى فاى ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:56] [INFO   ] [import] [735/2978] ❌ منظف الزجاج الأمامي للسيارة لتحسين الوضو | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:52:58] [INFO   ] [action-disable_track] [45/301] ✅ تابلت Modio M791 ضمان 6 شهور + كيبورد و  | HTTP 200
+[2026-10-18 15:52:59] [INFO   ] [import] [736/2978] ❌ عرض المكيف المتنقل بدون كهرباء (مكيف صحر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:01] [INFO   ] [import] [737/2978] ❌ عدسة الجوال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:02] [INFO   ] [import] [738/2978] ❌ منظف ومزيل للشحوم عن أسطح محركات السيارا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:04] [INFO   ] [action-disable_track] [46/301] ✅ • فستان اسود | HTTP 200
+[2026-10-18 15:53:05] [INFO   ] [import] [739/2978] ❌ عرض التبريد الخارجى (مجموعة رذاذ 20 متر  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:07] [INFO   ] [import] [740/2978] ❌ ماكينة اللحام الألمانية 220 فولت بضمان ع | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:08] [INFO   ] [import] [741/2978] ❌ (عرض التوفيرمن خرطوم ال 30 متر( قطعتين + | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:10] [INFO   ] [action-disable_track] [47/301] ✅ مثبت المسامير الألماني + 30 مسمار | HTTP 200
+[2026-10-18 15:53:11] [INFO   ] [import] [742/2978] ❌ بور بنك بمروحة 2 بطارية ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:13] [INFO   ] [import] [743/2978] ❌ قبضة حامل الجوال ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:14] [INFO   ] [import] [744/2978] ❌ سيستم كاميرات كامل 4كاميرات مع جهاز تسجي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:16] [INFO   ] [action-disable_track] [48/301] ✅ الماكينة اللاسلكية لتلميع السيارات | HTTP 200
+[2026-10-18 15:53:17] [INFO   ] [import] [745/2978] ❌ شاحن أنكر ضمان عام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:19] [INFO   ] [import] [746/2978] ❌ كماشة قطع كروم فاناديوم فولاذي ثقيلة | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:20] [INFO   ] [import] [747/2978] ❌ بخاخ تجديد بلاستيك السيارة 500 مل | ضمان | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:22] [INFO   ] [action-disable_track] [49/301] ✅ قلم تاتش للأجهزة الذكية | HTTP 200
+[2026-10-18 15:53:23] [INFO   ] [import] [748/2978] ❌ كواية السفر و الطلعات القابلة للطي | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:25] [INFO   ] [import] [749/2978] ❌ عرض 4 المشد الضاغط الحراري للركبة والساق | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:26] [INFO   ] [import] [750/2978] ❌ عرض (خزان الماء الذكى 20 لتر + مكيف صحرا | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:28] [INFO   ] [action-disable_track] [50/301] ✅ • Note 15 مزود ب كيبورد | HTTP 200
+[2026-10-18 15:53:29] [INFO   ] [import] [751/2978] ❌ S42 كاميرا لاسلكية بالطاقة الشمسية  - 4  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:31] [INFO   ] [import] [752/2978] ❌ داش كام ثلاثية الرؤية بجودة 1080P بضمان  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:32] [INFO   ] [import] [753/2978] ❌ S45 كاميرا لاسلكية بالطاقة الشمسية  - 4  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:34] [INFO   ] [action-disable_track] [51/301] ✅ • عارض سرعة السيارة يناسب جميع السيارات | HTTP 200
+[2026-10-18 15:53:35] [INFO   ] [import] [754/2978] ❌ 4 مصابيح LED لاسلكية وامضة مع جهاز تحكم  | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:37] [INFO   ] [import] [755/2978] ❌ غطاء سيارة عالمي من قماش أكسفورد | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:38] [INFO   ] [import] [756/2978] ❌ الكريم الأفغاني لتطويل الشعر - 150 جرام | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:41] [INFO   ] [action-disable_track] [52/301] ✅ • تابلت S900 بضمان 6 شهور | HTTP 200
+[2026-10-18 15:53:41] [INFO   ] [import] [757/2978] ❌ مضخة فوم قوية شديدة لاسلكية شديدة بقوة 5 | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:43] [INFO   ] [import] [758/2978] ❌ جهاز تنظيف بخار بالضغط العالي من دينكس ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:44] [INFO   ] [import] [759/2978] ❌ محبس إلكترونى ذكى لجميع الاستخدامات | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:46] [INFO   ] [action-disable_track] [53/301] ✅ • شاشة مرنة ذكية للسيارة | HTTP 200
+[2026-10-18 15:53:47] [INFO   ] [import] [760/2978] ❌ ثلاجة النزهات للسيارة و المنزل 4 لتر ، ب | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:49] [INFO   ] [import] [761/2978] ❌ مصباح قاتل الناموس والبعوض الكهربائي لغر | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:50] [INFO   ] [import] [762/2978] ❌ ألعاب الرماية الكهربائية للأطفال | VALIDATION_MISSING:images,thumb
+[2026-10-18 15:53:52] [INFO   ] [action-disable_track] [54/301] ✅ كافر جوال وباوربنك لحماية الأيفون وحل مش | HTTP 200
