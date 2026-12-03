@@ -48,8 +48,8 @@ ctk.set_default_color_theme("blue")
 # ============================================================
 # الإعدادات الأساسية
 # ============================================================
-EO_KEY = os.getenv("EASYORDERS_API_KEY", "ab6d0b8f-a003-4da2-a3c1-7ff3b061b8e1")
-TG_KEY = os.getenv("TAAGER_API_KEY", "TK-Dh3Fn4ViG4StXV8P59lAkbeEfTjcC6ni9h6VGxrBDNfkAg-20260518161014-009416373A10D31649ABA00EB51585BC")
+EO_KEY = os.getenv("EASYORDERS_API_KEY", "")
+TG_KEY = os.getenv("TAAGER_API_KEY", "")
 EO_BASE = "https://api.easy-orders.net/api/v1/external-apps"
 TG_BASE = "https://public.api.taager.com/v0"
 EO_H = {"Api-Key": EO_KEY, "Accept": "application/json"}

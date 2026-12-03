@@ -1,0 +1,30 @@
+# Secrets & API keys
+.env
+*.env
+.env.*
+api.txt
+
+# Backups & archives
+**/backups/
+*.zip
+
+# Databases, cache & runtime data
+**/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & reports
+**/logs/
+*.log
+**/reports/
+
+# API discovery dumps
+**/field_discovery/
+
+# Python cache
+__pycache__/
+*.py[cod]
+# Virtual environments
+.venv/
+venv/
