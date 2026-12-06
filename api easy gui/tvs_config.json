@@ -1,36 +1,71 @@
 {
   "use_sku_exact": true,
   "use_sku_signature": true,
-  "use_name_exact": false,
-  "use_name_fuzzy": false,
-  "name_fuzzy_min": 0.9,
-  "min_confidence": 0.99,
-  "archive_age_days": 1230,
+  "use_image_uuid": true,
+  "use_name_exact": true,
+  "use_name_fuzzy": true,
+  "name_fuzzy_min": 0.85,
+  "min_confidence": 0.85,
+  "archive_age_days": 365,
   "default_restore_qty": 50,
+  "low_stock_qty": 5,
+  "zero_delisted_taager": true,
   "learned_fields": [],
-  "max_rpm": 40,
+  "learned_fields_by_country": {},
+  "max_rpm": 35,
   "circuit_breaker_threshold": 5,
-  "active_country": "KSA",
-  "comparison_mode": "sku_only",
+  "active_country": "EGY",
+  "comparison_mode": "combined",
   "action_field": "stock",
   "restore_policy": {
     "only_if_tvs_zeroed": true,
     "fallback_qty": 25
   },
   "pricing": {
-    "margin_type": "percent",
-    "margin_value": 0.0,
-    "round_to_9": false,
+    "currency": "EGP",
+    "margin_type": "fixed",
+    "margin_value": 100.0,
+    "round_to_9": true,
     "round_step": 10,
-    "min_margin_pct": 15,
-    "min_margin_abs": 20,
-    "currency": "EGP"
+    "min_margin_pct": 15.0,
+    "min_margin_abs": 30.0
+  },
+  "pricing_by_country": {
+    "EGY": {
+      "currency": "EGP",
+      "margin_type": "fixed",
+      "margin_value": 100.0,
+      "round_to_9": true,
+      "round_step": 10,
+      "min_margin_pct": 15.0,
+      "min_margin_abs": 30.0
+    },
+    "KSA": {
+      "currency": "SAR",
+      "margin_type": "fixed",
+      "margin_value": 35.0,
+      "round_to_9": false,
+      "round_step": 5,
+      "min_margin_pct": 15.0,
+      "min_margin_abs": 15.0
+    },
+    "UAE": {
+      "currency": "AED",
+      "margin_type": "fixed",
+      "margin_value": 35.0,
+      "round_to_9": false,
+      "round_step": 5,
+      "min_margin_pct": 15.0,
+      "min_margin_abs": 15.0
+    }
   },
   "field_mapping": {},
   "import": {
     "auto_slug": true,
     "default_track_stock": true,
-    "default_disable_orders": false
+    "default_disable_orders": true,
+    "enable_taager_submit": true,
+    "only_available": true
   },
   "ui": {
     "theme": "dark",
