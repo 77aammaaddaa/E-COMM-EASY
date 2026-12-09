@@ -554,6 +554,56 @@ def _extract_taager_net_cost(variant: dict) -> tuple:
     return round(net_cost, 2), round(tg_price, 2), round(tg_profit, 2)
 
 
+def save_eo_cache(country_iso: str, products: list, ts_iso: str = None) -> str:
+    """Atomically save EasyOrders products cache and return ISO timestamp."""
+    ts = ts_iso or datetime.now(timezone.utc).isoformat()
+    try:
+        cache_file = CACHE_DIR / f"eo_{country_iso}_latest.json"
+        tmp = cache_file.with_suffix(".tmp")
+        tmp.write_text(json.dumps({
+            "ts": ts,
+            "count": len(products),
+            "products": products,
+        }, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(cache_file)
+    except Exception as e:
+        write_to_log_file("WARNING", f"EO cache write failed: {e}")
+    return ts
+
+
+def load_eo_cache(country_iso: str) -> tuple:
+    """Load cached EasyOrders products for country_iso -> (products_list, ts_iso)."""
+    cache_file = CACHE_DIR / f"eo_{country_iso}_latest.json"
+    if not cache_file.exists():
+        return ([], "")
+    try:
+        d = json.loads(cache_file.read_text(encoding="utf-8"))
+        prods = d.get("products")
+        if isinstance(prods, list) and prods:
+            return (prods, str(d.get("ts") or ""))
+    except Exception as e:
+        write_to_log_file("WARNING", f"EO cache read failed ({country_iso}): {e}")
+    return ([], "")
+
+
+def load_taager_cache(country_iso: str) -> tuple:
+    """Load cached Taager catalog for country_iso -> (by_sku, by_name, total, ts_iso)."""
+    cache_file = CACHE_DIR / f"tg_{country_iso}_latest.json"
+    if not cache_file.exists():
+        return ({}, {}, 0, "")
+    try:
+        d = json.loads(cache_file.read_text(encoding="utf-8"))
+        by_sku = d.get("by_sku")
+        by_name = d.get("by_name")
+        if isinstance(by_sku, dict) and by_sku and isinstance(by_name, dict):
+            return (by_sku, by_name, int(d.get("total") or len(by_sku)), str(d.get("ts") or ""))
+        # Metadata-only legacy cache: still return timestamp so user knows when it was pulled
+        return ({}, {}, int(d.get("total") or 0), str(d.get("ts") or ""))
+    except Exception as e:
+        write_to_log_file("WARNING", f"TG cache read failed ({country_iso}): {e}")
+    return ({}, {}, 0, "")
+
+
 def pull_easyorders(ctx: APIContext, progress=None, max_pages=500):
     """
     Transactional EasyOrders catalog puller (Fixes BUG-058, BUG-103).
@@ -579,8 +629,12 @@ def pull_easyorders(ctx: APIContext, progress=None, max_pages=500):
 
         if data is None:
             failed_pages.append(page)
+            err_snip = str(err or "").replace("\n", " ")[:180]
             if progress:
-                progress(f"⚠️ فشل صفحة EasyOrders {page} (HTTP {status}) — محاولة استرجاع...")
+                if page == 1 and err_snip:
+                    progress(f"❌ فشل صفحة EasyOrders 1 (HTTP {status}): {err_snip}")
+                else:
+                    progress(f"⚠️ فشل صفحة EasyOrders {page} (HTTP {status}) — محاولة استرجاع...")
             if page == 1:
                 write_to_log_file("ERROR", f"EO pull page 1 failed ({status}): {err}")
                 return None
@@ -626,17 +680,7 @@ def pull_easyorders(ctx: APIContext, progress=None, max_pages=500):
 
     # Atomic cache save ONLY if pull succeeded with real data and zero unrecovered page drops (BUG-058)
     if all_p and not still_failed:
-        try:
-            cache_file = CACHE_DIR / f"eo_{ctx.country_iso}_latest.json"
-            tmp = cache_file.with_suffix(".tmp")
-            tmp.write_text(json.dumps({
-                "ts": datetime.now(timezone.utc).isoformat(),
-                "count": len(all_p),
-                "products": all_p,
-            }, ensure_ascii=False), encoding="utf-8")
-            tmp.replace(cache_file)
-        except Exception as e:
-            write_to_log_file("WARNING", f"EO cache write failed: {e}")
+        save_eo_cache(ctx.country_iso, all_p)
     elif still_failed and progress:
         progress(f"⚠️ لم يُحدَّث الكاش لوجود صفحات ناقصة: {still_failed}")
 
@@ -822,6 +866,8 @@ def pull_taager(ctx: APIContext, progress=None, max_pages=200):
                 "count": len(by_sku),
                 "total": total,
                 "failed_pages": len(failed_pages),
+                "by_sku": by_sku,
+                "by_name": by_name,
             }, ensure_ascii=False), encoding="utf-8")
             tmp.replace(cache_file)
         except Exception as e:
@@ -1030,6 +1076,7 @@ class SmartPatcher:
 _B2B_SPAM_LINE_RE = re.compile(
     r"(?i)(عمول[ةه]\s*المسوق|سعر\s*الجمل[ةه]|drive\.google\.com|للمسوقين\s*فقط|الدرايف\s*:)"
 )
+_SERVICE_ITEM_RE = re.compile(r"(?i)(ضمان\s*إضافي|ضمان\s*اضافي|extra\s*warranty)")
 
 
 class ProductImporter:
@@ -1099,6 +1146,8 @@ class ProductImporter:
         name = self._extract_name(tg_product)
         if not name:
             return {"_skip": "NO_NAME"}
+        if self.import_cfg.get("exclude_service_items", True) and _SERVICE_ITEM_RE.search(name):
+            return {"_skip": "SERVICE_ITEM", "_detail": name[:50]}
 
         is_av, is_low = self._is_product_available(tg_product)
         if self.import_cfg.get("only_available", True) and not is_av:
@@ -1190,6 +1239,12 @@ class ProductImporter:
                     self.ctx.eo_limiter.penalize(wait)
                     time.sleep(wait + random.uniform(0.3, 1.0))
                     continue
+                cat = APIErrorParser.classify(r.status_code, body)
+                if cat in ("PLAN_LIMIT_REACHED", "STORE_INACTIVE_OR_OVERDUE"):
+                    return {
+                        "ok": False, "status": r.status_code, "body": body,
+                        "category": cat, "fatal_limit": True,
+                    }
                 if r.status_code == 400 and attempt == 0 and (
                     "is_taager_submit_active" in payload or "cost_price" in payload
                 ):
@@ -1197,6 +1252,10 @@ class ProductImporter:
                     payload = dict(payload)
                     payload.pop("is_taager_submit_active", None)
                     payload.pop("cost_price", None)
+                    continue
+                if cat == "DUPLICATE_PRODUCT" and attempt < retries and payload.get("slug"):
+                    payload = dict(payload)
+                    payload["slug"] = f"{payload['slug'][:65]}-{random.randint(100, 999)}"
                     continue
                 created_obj = None
                 if 200 <= r.status_code < 300:

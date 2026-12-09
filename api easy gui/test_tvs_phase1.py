@@ -264,5 +264,75 @@ class TestTVSPhase1(unittest.TestCase):
                 tvs_core.ENV_FILE = orig_env
 
 
+
+    def test_09_plan_limit_and_service_item_filter(self):
+        self.assertEqual(
+            tvs_domain.APIErrorParser.classify(400, '{"message":"You reached your plan products limit"}'),
+            "PLAN_LIMIT_REACHED",
+        )
+        ctx = tvs_infra.APIContext("eo_test", "tg_test", "ARE", 30)
+        cfg = json.loads((SRC_DIR / "tvs_config.json").read_text(encoding="utf-8"))
+        imp = tvs_infra.ProductImporter(ctx, tvs_core.get_country_pricing(cfg, "UAE"), cfg["import"])
+        svc = {"name": {"ar": "ضمان إضافي 12 شهر"}, "variants": [{"sku": "UA12", "price": 30, "profit": 5, "availability": "available"}]}
+        self.assertEqual(imp.build_payload(svc)["_skip"], "SERVICE_ITEM")
+
+
+    def test_10_wallet_guard_overdue_and_persistent_cache(self):
+        from tvs_core import EO_IMPORT_COST_USD, format_cache_timestamp
+        from tvs_domain import APIErrorParser
+        from tvs_infra import save_eo_cache, load_eo_cache
+
+        self.assertAlmostEqual(EO_IMPORT_COST_USD, 0.003, places=6)
+        self.assertEqual(
+            APIErrorParser.classify(400, '{"message":"Store not active or has over due"}'),
+            "STORE_INACTIVE_OR_OVERDUE",
+        )
+        self.assertIn("محفظة", APIErrorParser.humanize("STORE_INACTIVE_OR_OVERDUE"))
+
+        sample = [{"id": "p1", "name": "Test Item", "sku": "SA123"}]
+        ts = save_eo_cache("TST", sample)
+        loaded, loaded_ts = load_eo_cache("TST")
+        self.assertEqual(len(loaded), 1)
+        self.assertEqual(loaded[0]["sku"], "SA123")
+        self.assertEqual(loaded_ts, ts)
+
+        disp, age = format_cache_timestamp(ts)
+        self.assertIn("الآن", disp)
+        self.assertGreaterEqual(age, 0.0)
+        self.assertLess(age, 2.0)
+
+        # Clean up test cache file
+        from tvs_core import CACHE_DIR
+        tf = CACHE_DIR / "eo_TST_latest.json"
+        if tf.exists():
+            tf.unlink()
+
+
+
+    def test_11_arabic_reserved_slug_and_post_stub_merge(self):
+        from tvs_domain import APIErrorParser
+        from tvs_core import norm_sku
+
+        self.assertEqual(
+            APIErrorParser.classify(400, '{"message":"رابط المنتج محجوز"}'),
+            "DUPLICATE_PRODUCT",
+        )
+        # Verify merging payload + minimal POST stub retains sku/taager_code/name/slug
+        payload = {
+            "name": "بودرة ملء فراغات الشعر",
+            "sku": "EG040402WEPL99",
+            "taager_code": "EG040402WEPL99",
+            "slug": "hair-powder-123",
+            "price": 250,
+            "quantity": 100,
+        }
+        stub = {"id": "eo-new-123", "sku": None}
+        merged = dict(payload)
+        merged.update({k: v for k, v in stub.items() if v is not None})
+        self.assertEqual(merged["id"], "eo-new-123")
+        self.assertEqual(norm_sku(merged["sku"]), norm_sku("EG040402WEPL99"))
+        self.assertEqual(merged["taager_code"], "EG040402WEPL99")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

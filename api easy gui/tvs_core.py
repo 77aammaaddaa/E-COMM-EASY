@@ -50,7 +50,35 @@ if sys.stdout and getattr(sys.stdout, "encoding", None) and sys.stdout.encoding.
 # ═══════════════════════════════════════════════════════════════════
 # [02] PATHS & LOGGING
 # ═══════════════════════════════════════════════════════════════════
-APP_VERSION = "10.2.0"
+APP_VERSION = "10.2.2"
+EO_IMPORT_COST_USD = 0.003  # EasyOrders Taager import fee per product ($1 = 333 products)
+
+
+def format_cache_timestamp(ts_iso: str) -> tuple:
+    """Return (arabic_display_str, age_minutes) from an ISO-8601 UTC timestamp."""
+    if not ts_iso:
+        return ("لم يُسحب بعد", -1.0)
+    try:
+        dt = datetime.fromisoformat(str(ts_iso).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        now = datetime.now(timezone.utc)
+        age_min = max(0.0, (now - dt).total_seconds() / 60.0)
+        local_str = dt.astimezone().strftime("%m-%d %H:%M")
+        if age_min < 1:
+            age_txt = "الآن"
+        elif age_min < 60:
+            age_txt = f"منذ {int(age_min)} د"
+        elif age_min < 1440:
+            hrs = int(age_min // 60)
+            rem_m = int(age_min % 60)
+            age_txt = f"منذ {hrs} س" + (f" و{rem_m} د" if rem_m >= 5 else "")
+        else:
+            days = int(age_min // 1440)
+            age_txt = f"منذ {days} يوم"
+        return (f"{local_str} ({age_txt})", age_min)
+    except Exception:
+        return (str(ts_iso)[:16], -1.0)
 
 BASE_DIR    = Path(__file__).parent.resolve()
 DATA_DIR    = BASE_DIR / "data"

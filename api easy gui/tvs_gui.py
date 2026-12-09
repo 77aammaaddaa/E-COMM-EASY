@@ -14,7 +14,8 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from tvs_core import (
-    APP_VERSION, ensure_packages, REPORTS_DIR, BACKUPS_DIR, LOGS_DIR, ENV_FILE,
+    APP_VERSION, EO_IMPORT_COST_USD, format_cache_timestamp,
+    ensure_packages, REPORTS_DIR, BACKUPS_DIR, LOGS_DIR, ENV_FILE,
     CountryRegistry, load_config, save_config,
     get_country_pricing, set_country_pricing,
     write_to_log_file, shutdown_logging, norm_sku, clean_name,
@@ -33,6 +34,7 @@ from tvs_domain import (
 )
 from tvs_infra import (
     APIContext, DB, create_backup,
+    save_eo_cache, load_eo_cache, load_taager_cache,
     pull_easyorders, pull_taager,
     SmartPatcher, ProductImporter, DiagnosticCollector,
 )
@@ -161,6 +163,8 @@ class TVSApp(ctk.CTk):
         self.eo_products = []
         self.tg_by_sku = {}
         self.tg_by_name = {}
+        self.eo_cache_ts = ""
+        self.tg_cache_ts = ""
         self.results = None
         self.match_stats = Counter()
         self.all_items = []
@@ -260,8 +264,11 @@ class TVSApp(ctk.CTk):
         )
         self.country_menu.pack(side="left", padx=6)
 
+        ctk.CTkButton(header, text="🔄 .env", width=75, height=30,
+                      fg_color=COLORS["border"], hover_color="#444",
+                      command=self._reload_env).pack(side="right", padx=(6, 18), pady=18)
         self.key_status = ctk.CTkLabel(header, text="", font=ctk.CTkFont(size=12))
-        self.key_status.pack(side="right", padx=24, pady=18)
+        self.key_status.pack(side="right", padx=8, pady=18)
 
         body = ctk.CTkFrame(self, fg_color="transparent")
         body.pack(fill="both", expand=True, padx=12, pady=8)
@@ -336,20 +343,30 @@ class TVSApp(ctk.CTk):
                                            font=ctk.CTkFont(size=13, weight="bold"),
                                            command=self._do_pull_easy)
         self.pull_easy_btn.pack(side="left", padx=6)
-        self.easy_count_lbl = ctk.CTkLabel(r, text="0 منتج",
+        eo_col = ctk.CTkFrame(r, fg_color="transparent"); eo_col.pack(side="left", padx=8)
+        self.easy_count_lbl = ctk.CTkLabel(eo_col, text="0 منتج",
                                            font=ctk.CTkFont(size=12, weight="bold"),
                                            text_color=COLORS["text"])
-        self.easy_count_lbl.pack(side="left", padx=8)
+        self.easy_count_lbl.pack(anchor="w")
+        self.easy_ts_lbl = ctk.CTkLabel(eo_col, text="🕒 لم يُسحب بعد",
+                                        font=ctk.CTkFont(size=10),
+                                        text_color=COLORS["text_muted"])
+        self.easy_ts_lbl.pack(anchor="w")
 
         self.pull_tg_btn = ctk.CTkButton(r, text="🛒 سحب Taager", width=200, height=44,
                                          fg_color=COLORS["info"], hover_color="#0766b5",
                                          font=ctk.CTkFont(size=13, weight="bold"),
                                          command=self._do_pull_taager)
-        self.pull_tg_btn.pack(side="left", padx=18)
-        self.tg_count_lbl = ctk.CTkLabel(r, text="0 SKU",
+        self.pull_tg_btn.pack(side="left", padx=(24, 6))
+        tg_col = ctk.CTkFrame(r, fg_color="transparent"); tg_col.pack(side="left", padx=8)
+        self.tg_count_lbl = ctk.CTkLabel(tg_col, text="0 SKU",
                                          font=ctk.CTkFont(size=12, weight="bold"),
                                          text_color=COLORS["text"])
-        self.tg_count_lbl.pack(side="left", padx=8)
+        self.tg_count_lbl.pack(anchor="w")
+        self.tg_ts_lbl = ctk.CTkLabel(tg_col, text="🕒 لم يُسحب بعد",
+                                      font=ctk.CTkFont(size=10),
+                                      text_color=COLORS["text_muted"])
+        self.tg_ts_lbl.pack(anchor="w")
 
         self.progress_bar = ctk.CTkProgressBar(f, height=8, progress_color=COLORS["primary"])
         self.progress_bar.pack(fill="x", padx=18, pady=(4, 14))
@@ -539,9 +556,20 @@ class TVSApp(ctk.CTk):
                           ).pack(side="left", padx=6, pady=6)
 
         imp_tab = self.action_tabs.add("⬆️ الاستيراد")
-        ctk.CTkButton(imp_tab, text="⬆️ استيراد المنتجات المتاحة الجديدة من تاجر", width=320, height=34,
+        ctk.CTkButton(imp_tab, text="⬆️ استيراد المنتجات المتاحة الجديدة من تاجر", width=300, height=34,
                       fg_color=COLORS["info"],
                       command=self._do_import_new).pack(side="left", padx=6, pady=6)
+        imp_lim_fr = ctk.CTkFrame(imp_tab, fg_color="transparent"); imp_lim_fr.pack(side="left", padx=10)
+        ctk.CTkLabel(imp_lim_fr, text="حد الدفعة (0=الكل):", font=ctk.CTkFont(size=11)).pack(side="left")
+        self.import_limit_entry = ctk.CTkEntry(imp_lim_fr, width=65)
+        self.import_limit_entry.insert(0, str(self.cfg.get("import", {}).get("batch_limit", 100)))
+        self.import_limit_entry.pack(side="left", padx=4)
+        ctk.CTkLabel(
+            imp_tab,
+            text=f"💰 رسوم استيراد تاجر في EO: ${EO_IMPORT_COST_USD:.3f}/منتج (100 منتج = $0.30) | السحب والتحديث مجاني ($0)",
+            font=ctk.CTkFont(size=11),
+            text_color=COLORS["warning"],
+        ).pack(side="left", padx=10)
 
         br2 = ctk.CTkFrame(f, fg_color="transparent"); br2.pack(fill="x", padx=18, pady=8)
         self.dry_run_var = ctk.BooleanVar(value=True)
@@ -600,6 +628,22 @@ class TVSApp(ctk.CTk):
         except Exception as e:
             write_to_log_file("WARNING", f"Pricing UI sync failed: {e}")
 
+    def _reload_env(self):
+        if self.action_running:
+            messagebox.showwarning("مشغول", "أوقف العملية الحالية قبل إعادة تحميل .env")
+            return
+        cur = self.registry.active
+        self.registry.load(ENV_FILE)
+        self.country_labels = {self.registry.countries[s]["label"]: s for s in self.registry.available}
+        self.country_menu.configure(values=list(self.country_labels.keys()) or ["(none)"])
+        target = cur if cur in self.registry.available else self.registry.active
+        if target:
+            lbl = next((l for l, s in self.country_labels.items() if s == target), "")
+            if lbl:
+                self.country_var.set(lbl)
+            self._activate_country(target)
+        self.log("🔄 تم إعادة تحميل المفاتيح من .env بنجاح", "success")
+
     def _on_country_change(self, label):
         if self.action_running:
             messagebox.showwarning("مشغول", "لا يمكن تبديل الدولة أثناء تنفيذ عملية. أوقف العملية أولاً.")
@@ -623,9 +667,24 @@ class TVSApp(ctk.CTk):
         self.eo_products = []
         self.tg_by_sku = {}
         self.tg_by_name = {}
+        self.eo_cache_ts = ""
+        self.tg_cache_ts = ""
         self.results = None
         self.all_items = []
         self._tree_id_to_rec = {}
+
+        # Auto-load local persistent cache for this country to avoid unnecessary re-pulls
+        cached_eo, eo_ts = load_eo_cache(info["iso"])
+        if cached_eo:
+            self.eo_products = cached_eo
+            self.eo_cache_ts = eo_ts
+        cached_sku, cached_name, _, tg_ts = load_taager_cache(info["iso"])
+        if cached_sku:
+            self.tg_by_sku = cached_sku
+            self.tg_by_name = cached_name
+            self.tg_cache_ts = tg_ts
+        elif tg_ts:
+            self.tg_cache_ts = tg_ts
 
         # Load isolated learned_fields for this country
         lf_by_c = self.cfg.get("learned_fields_by_country") or {}
@@ -634,8 +693,6 @@ class TVSApp(ctk.CTk):
 
         if not initial:
             try:
-                self.easy_count_lbl.configure(text="0 منتج")
-                self.tg_count_lbl.configure(text="0 SKU")
                 self.pull_easy_btn.configure(state="normal")
                 self.pull_tg_btn.configure(state="normal")
                 for lbl in self.stat_lbls.values():
@@ -645,6 +702,7 @@ class TVSApp(ctk.CTk):
                 self.progress_bar.set(0)
             except Exception as e:
                 write_to_log_file("WARNING", f"Country UI reset error: {e}")
+        self._refresh_cache_labels()
         self.cfg["active_country"] = slot
         self._refresh_key_status()
         pcfg = get_country_pricing(self.cfg, slot)
@@ -652,11 +710,50 @@ class TVSApp(ctk.CTk):
             f"🌍 الدولة → {info['label']} (iso={info['iso']}, currency={pcfg['currency']}, rpm={rpm})",
             "success",
         )
+        if self.eo_products or self.tg_by_sku:
+            eo_disp, _ = format_cache_timestamp(self.eo_cache_ts)
+            tg_disp, _ = format_cache_timestamp(self.tg_cache_ts)
+            self.log(
+                f"📂 كاش محلي جاهز بدون سحب: EO={len(self.eo_products):,} ({eo_disp}) | Taager={len(self.tg_by_sku):,} ({tg_disp})",
+                "info",
+            )
+
+    def _refresh_cache_labels(self):
+        try:
+            eo_disp, eo_age = format_cache_timestamp(self.eo_cache_ts)
+            if self.eo_products:
+                self.easy_count_lbl.configure(text=f"{len(self.eo_products):,} منتج")
+                eo_col = COLORS["success"] if 0 <= eo_age < 60 else (COLORS["warning"] if eo_age < 720 else COLORS["text_muted"])
+                self.easy_ts_lbl.configure(text=f"🕒 آخر سحب: {eo_disp}", text_color=eo_col)
+            else:
+                self.easy_count_lbl.configure(text="0 منتج")
+                self.easy_ts_lbl.configure(text=f"🕒 {eo_disp}", text_color=COLORS["text_muted"])
+
+            tg_disp, tg_age = format_cache_timestamp(self.tg_cache_ts)
+            if self.tg_by_sku:
+                self.tg_count_lbl.configure(text=f"{len(self.tg_by_sku):,} SKU")
+                tg_col = COLORS["success"] if 0 <= tg_age < 60 else (COLORS["warning"] if tg_age < 720 else COLORS["text_muted"])
+                self.tg_ts_lbl.configure(text=f"🕒 آخر سحب: {tg_disp}", text_color=tg_col)
+            else:
+                self.tg_count_lbl.configure(text="0 SKU")
+                extra = f"🕒 آخر سحب: {tg_disp} (اسحب لحفظ الكاش)" if self.tg_cache_ts else "🕒 لم يُسحب بعد"
+                self.tg_ts_lbl.configure(text=extra, text_color=COLORS["text_muted"])
+        except Exception:
+            pass
 
     # ---------- pull (Epoch-guarded against BUG-055 & BUG-058) ----------
     def _do_pull_easy(self):
         if not self.ctx or self.action_running:
             return
+        if self.eo_products and self.eo_cache_ts:
+            disp, age_min = format_cache_timestamp(self.eo_cache_ts)
+            if 0 <= age_min < 15:
+                if not messagebox.askyesno(
+                    "البيانات حديثة",
+                    f"تم سحب EasyOrders مؤخراً ({disp}) — {len(self.eo_products):,} منتج جاهز في الكاش.\n"
+                    f"هل تريد إعادة السحب الآن؟",
+                ):
+                    return
         self.pull_easy_btn.configure(state="disabled")
         self.progress_bar.set(0.1)
         self.log("سحب EasyOrders...")
@@ -675,8 +772,9 @@ class TVSApp(ctk.CTk):
                 self.after(0, lambda: self.pull_easy_btn.configure(state="normal"))
                 return
             self.eo_products = products
+            self.eo_cache_ts = datetime.now(timezone.utc).isoformat()
             self.after(0, lambda: [
-                self.easy_count_lbl.configure(text=f"{len(self.eo_products):,} ({el:.1f}s)"),
+                self._refresh_cache_labels(),
                 self.pull_easy_btn.configure(state="normal"),
                 self.progress_bar.set(0.5),
             ])
@@ -687,6 +785,15 @@ class TVSApp(ctk.CTk):
     def _do_pull_taager(self):
         if not self.ctx or self.action_running:
             return
+        if self.tg_by_sku and self.tg_cache_ts:
+            disp, age_min = format_cache_timestamp(self.tg_cache_ts)
+            if 0 <= age_min < 15:
+                if not messagebox.askyesno(
+                    "البيانات حديثة",
+                    f"تم سحب Taager مؤخراً ({disp}) — {len(self.tg_by_sku):,} SKU جاهز في الكاش.\n"
+                    f"هل تريد إعادة السحب الآن؟",
+                ):
+                    return
         self.pull_tg_btn.configure(state="disabled")
         self.progress_bar.set(0.1)
         self.log("سحب Taager...")
@@ -706,8 +813,9 @@ class TVSApp(ctk.CTk):
                 return
             self.tg_by_sku = by_sku
             self.tg_by_name = by_name
+            self.tg_cache_ts = datetime.now(timezone.utc).isoformat()
             self.after(0, lambda: [
-                self.tg_count_lbl.configure(text=f"{len(by_sku):,} ({el:.1f}s)"),
+                self._refresh_cache_labels(),
                 self.pull_tg_btn.configure(state="normal"),
                 self.progress_bar.set(0.5),
             ])
@@ -863,11 +971,12 @@ class TVSApp(ctk.CTk):
         sel = self.tree.selection() if hasattr(self, "tree") else ()
         return [self._tree_id_to_rec[iid] for iid in sel if iid in self._tree_id_to_rec]
 
-    def _sync_memory_after_patch(self, rec: dict, applied: dict):
-        """Immediately update in-memory product dict & record after successful PATCH (BUG-033)."""
+    def _sync_memory_after_patch(self, rec: dict, applied: dict, field=None, action_key=None):
+        """Immediately update in-memory product dict, remove completed item from action bucket & refresh KPIs."""
         if not applied:
             return
         raw = rec.get("_raw")
+        pid = rec.get("id")
         for k, v in applied.items():
             if isinstance(raw, dict):
                 raw[k] = v
@@ -877,6 +986,29 @@ class TVSApp(ctk.CTk):
                 rec[k] = v
         if "sku" in applied or "taager_code" in applied:
             rec["needs_link"] = False
+            for it in self.all_items:
+                if it.get("id") == pid:
+                    it["needs_link"] = False
+                    it["sku"] = rec.get("sku", it.get("sku"))
+                    it["taager_code"] = rec.get("taager_code", it.get("taager_code"))
+        # Remove from old action bucket so clicking the same button twice won't re-run on already-fixed items
+        if self.results and pid:
+            move_to_skip = (
+                (field == ActionField.STOCK and action_key in ("zero", "restore"))
+                or (field == ActionField.VISIBILITY and action_key == "archive")
+            )
+            if move_to_skip:
+                old_b = rec.get("bucket")
+                if old_b and old_b != "skip" and old_b in self.results:
+                    self.results[old_b] = [x for x in self.results[old_b] if x.get("id") != pid]
+                    rec["bucket"] = "skip"
+                    rec["reason"] = f"done:{action_key}"
+                    self.results["skip"].append(rec)
+                for it in self.all_items:
+                    if it.get("id") == pid:
+                        it["bucket"] = "skip"
+                        it["reason"] = f"done:{action_key}"
+                        it["quantity"] = rec.get("quantity", it.get("quantity"))
 
     # ---------- actions (Fixes BUG-004, BUG-005, BUG-033, BUG-050, BUG-053, BUG-074, BUG-108, BUG-114) ----------
     def _do_action(self, field: ActionField, action_key: str):
@@ -1101,7 +1233,7 @@ class TVSApp(ctk.CTk):
                         if rec.get("sku") and matched_tg_sku:
                             DB.add_alias(norm_sku(rec["sku"]), matched_tg_sku, country_iso)
 
-                    self._sync_memory_after_patch(rec, r.get("applied_payload"))
+                    self._sync_memory_after_patch(rec, r.get("applied_payload"), field=field, action_key=action_key)
 
                     collector.add("ok", "OK", rec.get("name", ""))
                     self.log(f"[{i}/{n}] ✅ {(rec.get('name', '') or '')[:40]} | HTTP {r['status']}", "success")
@@ -1171,6 +1303,18 @@ class TVSApp(ctk.CTk):
         self.stop_btn.configure(state="disabled")
         self.progress_bar.set(1.0)
         self.diag_btn.configure(state="normal")
+        if self.results:
+            for k, lbl in self.stat_lbls.items():
+                lbl.configure(text=str(len(self.results.get(k, []))))
+        # Auto-save diagnostic JSON whenever live errors occurred
+        if summary.get("failed", 0) > 0:
+            try:
+                ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+                p = REPORTS_DIR / f"diagnostic_{ts}.json"
+                p.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+                self.log(f"💾 حفظ تقرير الأخطاء تلقائياً: {p.name}", "warning")
+            except Exception as e:
+                write_to_log_file("WARNING", f"Auto-save diagnostic failed: {e}")
         DiagnosticWindow(self, summary)
         self._refresh_table()
 
@@ -1250,13 +1394,32 @@ class TVSApp(ctk.CTk):
         if not candidates:
             messagebox.showinfo("انتهى", "لا توجد منتجات متاحة جديدة للاستيراد"); return
 
+        total_new_found = len(candidates)
+        try:
+            batch_limit = max(0, int(self.import_limit_entry.get().strip() or "0"))
+        except Exception:
+            batch_limit = 100
+        self.cfg.setdefault("import", {})["batch_limit"] = batch_limit
+        save_config(self.cfg)
+        if batch_limit > 0 and len(candidates) > batch_limit:
+            candidates = candidates[:batch_limit]
+            self.log(f"🛡️ تطبيق حد الدفعة: سيتم استيراد {len(candidates)} من أصل {total_new_found} منتج جديد")
+
         active_info = self.registry.get_active() or {}
         country_slot = active_info.get("slot", "EGY")
         dry = self.dry_run_var.get()
+        est_cost = len(candidates) * EO_IMPORT_COST_USD
+        limit_note = f" (من أصل {total_new_found})" if len(candidates) < total_new_found else ""
+        cost_line = (
+            f"💰 التكلفة التقديرية من محفظة EasyOrders: ${est_cost:.3f} (${EO_IMPORT_COST_USD:.3f} × {len(candidates)})"
+            if not dry else
+            f"🧪 وضع تجريبي — التكلفة $0.00 (لو مباشر: ${est_cost:.3f})"
+        )
         if not messagebox.askyesno(
-            "استيراد من تاجر",
-            f"استيراد {len(candidates)} منتج متاح وجديد في {country_slot}؟\n"
-            f"وضع: {'تجريبي' if dry else '⚠️ مباشر'}",
+            "استيراد من تاجر — تأكيد التكلفة",
+            f"استيراد {len(candidates)} منتج متاح وجديد{limit_note} في {country_slot}؟\n"
+            f"وضع: {'تجريبي' if dry else '⚠️ مباشر'}\n"
+            f"{cost_line}",
         ):
             return
         if not dry:
@@ -1293,6 +1456,8 @@ class TVSApp(ctk.CTk):
                         self.log(f"[{i}/{n}] 🧪 {payload['name'][:36]} | SKU={payload['sku']} | P={payload['price']}")
                     self._update_progress(i, n, collector)
             else:
+                consec_fail = 0
+                cb_lim = int(self.cfg.get("circuit_breaker_threshold", 5))
                 for i, tg in enumerate(candidates, 1):
                     if self.stop_requested or auth_abort.is_set():
                         break
@@ -1304,21 +1469,33 @@ class TVSApp(ctk.CTk):
                         continue
                     r = importer.create(payload)
                     if r["ok"]:
+                        consec_fail = 0
                         collector.add("ok", "OK", payload["name"])
+                        created_rec = dict(payload)
                         if isinstance(r.get("created"), dict):
-                            self.eo_products.append(r["created"])
+                            created_rec.update({k: v for k, v in r["created"].items() if v is not None})
+                        self.eo_products.append(created_rec)
                         self.log(f"[{i}/{n}] ✅ {payload['name'][:36]} | SKU={payload['sku']}", "success")
                     else:
+                        consec_fail += 1
                         cat = r.get("category", "?")
+                        body_snip = (r.get("body") or "").replace("\n", " ")[:140]
                         collector.add("fail", cat, payload["name"], r.get("body", ""))
-                        self.log(f"[{i}/{n}] ❌ {payload['name'][:36]} | {cat}", "error")
-                        if r.get("fatal_auth"):
+                        self.log(f"[{i}/{n}] ❌ {payload['name'][:36]} | {cat} | {body_snip}", "error")
+                        if r.get("fatal_auth") or r.get("fatal_limit"):
                             collector.set_circuit()
                             auth_abort.set()
-                            self.log(f"🛑 إيقاف الاستيراد فوراً بسبب خطأ صلاحيات ({cat})", "error")
+                            self.log(f"🛑 إيقاف الاستيراد فوراً ({APIErrorParser.humanize(cat)})", "error")
+                            break
+                        if consec_fail >= cb_lim:
+                            collector.set_circuit()
+                            self.log(f"🛑 إيقاف الاستيراد تلقائياً بعد {cb_lim} أخطاء متتالية — راجع نص الخطأ أعلاه", "error")
                             break
                     self._update_progress(i, n, collector)
 
+            if not dry and collector.success > 0 and self.ctx:
+                save_eo_cache(self.ctx.country_iso, self.eo_products, ts_iso=self.eo_cache_ts or None)
+                self.after(0, self._refresh_cache_labels)
             collector.duration = time.time() - t0
             summary = collector.get_summary()
             self.last_summary = summary

@@ -4,9 +4,9 @@
   "use_image_uuid": true,
   "use_name_exact": true,
   "use_name_fuzzy": true,
-  "name_fuzzy_min": 0.85,
-  "min_confidence": 0.85,
-  "archive_age_days": 365,
+  "name_fuzzy_min": 0.99,
+  "min_confidence": 0.99,
+  "archive_age_days": 999,
   "default_restore_qty": 50,
   "low_stock_qty": 5,
   "zero_delisted_taager": true,
@@ -24,7 +24,7 @@
   "pricing": {
     "currency": "EGP",
     "margin_type": "fixed",
-    "margin_value": 100.0,
+    "margin_value": 39.0,
     "round_to_9": true,
     "round_step": 10,
     "min_margin_pct": 15.0,
@@ -34,7 +34,7 @@
     "EGY": {
       "currency": "EGP",
       "margin_type": "fixed",
-      "margin_value": 100.0,
+      "margin_value": 39.0,
       "round_to_9": true,
       "round_step": 10,
       "min_margin_pct": 15.0,
@@ -43,8 +43,8 @@
     "KSA": {
       "currency": "SAR",
       "margin_type": "fixed",
-      "margin_value": 35.0,
-      "round_to_9": false,
+      "margin_value": 18.0,
+      "round_to_9": true,
       "round_step": 5,
       "min_margin_pct": 15.0,
       "min_margin_abs": 15.0
@@ -53,7 +53,7 @@
       "currency": "AED",
       "margin_type": "fixed",
       "margin_value": 35.0,
-      "round_to_9": false,
+      "round_to_9": true,
       "round_step": 5,
       "min_margin_pct": 15.0,
       "min_margin_abs": 15.0
@@ -65,7 +65,8 @@
     "default_track_stock": true,
     "default_disable_orders": true,
     "enable_taager_submit": true,
-    "only_available": true
+    "only_available": true,
+    "batch_limit": 100
   },
   "ui": {
     "theme": "dark",

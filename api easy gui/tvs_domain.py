@@ -58,6 +58,13 @@ class APIErrorParser:
         if status == 429: return "RATE_LIMIT"
         if status == -1:  return "NETWORK_ERROR"
         if status == 400:
+            low = (body or "").lower()
+            if any(k in low for k in ("not active", "over due", "overdue", "insufficient", "balance", "wallet", "الرصيد", "غير نشط", "مستحق")):
+                return "STORE_INACTIVE_OR_OVERDUE"
+            if any(k in low for k in ("limit", "quota", "maximum", "plan", "upgrade", "الحد الأقصى", "الحد الاقصى", "الباقة", "الباقه")):
+                return "PLAN_LIMIT_REACHED"
+            if any(k in low for k in ("slug", "already exists", "duplicate", "موجود بالفعل", "مستخدم بالفعل", "رابط المنتج محجوز", "محجوز")):
+                return "DUPLICATE_PRODUCT"
             miss = cls.parse_missing(body or "")
             return f"VALIDATION_MISSING:{','.join(sorted(miss))}" if miss else "VALIDATION_UNKNOWN"
         if 500 <= status < 600: return "SERVER_ERROR"
@@ -73,6 +80,9 @@ class APIErrorParser:
             "MISSING_THUMB": "🖼️ لا توجد صورة", "SKIPPED_PREFLIGHT": "⏭️ تخطي",
             "CIRCUIT_BREAK": "🛑 قاطع الدائرة", "NOT_TVS_ZEROED": "🛡️ لم يُصفَّر بواسطتنا",
             "MARGIN_UNSAFE": "💸 هامش غير آمن", "INVALID_PRICE": "⚠️ سعر غير صالح",
+            "STORE_INACTIVE_OR_OVERDUE": "💳 المتجر غير نشط أو رصيد محفظة EasyOrders غير كافٍ/عليه مستحقات",
+            "PLAN_LIMIT_REACHED": "🛑 وصلت للحد الأقصى للمنتجات في الباقة",
+            "DUPLICATE_PRODUCT": "♻️ منتج/رابط مكرر في المتجر",
         }
         if category.startswith("VALIDATION_MISSING:"):
             return f"📋 حقول مفقودة: {category.split(':', 1)[1]}"
