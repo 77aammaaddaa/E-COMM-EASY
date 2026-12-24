@@ -1,6 +1,6 @@
 /**
  * Store Switcher - Egypt, Saudi Arabia, UAE
- * Version 1.0
+ * Version 1.1
  * استخدم هذا الملف في أي متجر myeasyorders
  */
 
@@ -34,7 +34,7 @@
     ];
 
     // انتظر تحميل الصفحة بالكامل
-    window.addEventListener('DOMContentLoaded', function() {
+    function init() {
         const container = document.getElementById('store-switcher-container');
         if (!container) {
             console.warn('Store switcher container not found. Create a div with id="store-switcher-container"');
@@ -79,5 +79,12 @@
             btn.onclick = () => { window.location.href = store.url; };
             container.appendChild(btn);
         });
-    });
+    }
+
+    // لو الملف اتحمّل بعد DOMContentLoaded (زي متجر مصر) الحدث مش هييجي تاني، فنشتغل فوراً
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init, { once: true });
+    } else {
+        init();
+    }
 })();

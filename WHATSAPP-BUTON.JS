@@ -1,6 +1,6 @@
 /**
  * WhatsApp Chat Widget - Dynamic Options Supported (SPA Ready)
- * Version: 4.1
+ * Version: 4.2
  * GitHub: https://github.com/77aammaaddaa/E-COMM-EASY/blob/main/WHATSAPP-BUTON.JS
  */
 
@@ -17,17 +17,17 @@
 
     function escapeHtml(str) {
         return String(str == null ? '' : str)
-            .replace(/&/g, '&')
-            .replace(/</g, '<')
-            .replace(/>/g, '>')
-            .replace(/"/g, '"')
-            .replace(/'/g, ''');
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
     }
 
     function formatWelcomeText(str) {
         // السماح بوسم <br> فقط وتأمين باقي النص
         return escapeHtml(str)
-            .replace(/<br\s*\/?>/gi, '<br/>')
+            .replace(/&lt;br\s*\/?&gt;/gi, '<br/>')
             .replace(/\n/g, '<br/>');
     }
 
